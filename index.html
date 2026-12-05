@@ -573,6 +573,10 @@ show(1);
 <a class="btn" href="https://cal.com/inflexion-strategy-call/15min" style="flex:1.4;text-align:center;text-decoration:none;background:#16181A;color:#F4F1EA;padding:14px 12px;border-radius:999px;font-weight:600;font-size:15px">Book a free call</a>
 <a class="btn" href="#audit" style="flex:1;text-align:center;text-decoration:none;border:2px solid #16181A;color:#16181A;padding:12px 10px;border-radius:999px;font-weight:600;font-size:15px">Get my free audit</a>
 </div>
+<script>
+/* Hide the sticky bar while the quiz is on screen so it never covers an option or button. */
+if(window.IntersectionObserver)new IntersectionObserver(function(entries){document.querySelector(".mbar").style.visibility=entries[entries.length-1].isIntersecting?"hidden":"";}).observe(document.getElementById("audit"));
+</script>
 </div>
 
 
