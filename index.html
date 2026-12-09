@@ -504,9 +504,14 @@ if(!link||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
 e.preventDefault();
 if(!sending){cancel();clearError();done.hidden=true;done.textContent="";body.hidden=false;show(1);focusQuestion();}
 if(location.hash!=="#audit")history.pushState(null,"","#audit");
-scrollToEl($("audit"));
-glowWhenInView();
+scrollToTop();
+glowWhenAtTop();
 });
+
+/* Audit links go to the very top of the page, where the hero and quiz live. */
+function scrollToTop(){
+window.scrollTo({top:0,behavior:motion.matches?"instant":"smooth"});
+}
 
 /* Glow the quiz edges so people see where to fill it out. Runs again on each click. */
 var glowTimer=null,glowWait=null;
@@ -518,13 +523,11 @@ el.classList.add("is-glowing");
 clearTimeout(glowTimer);
 glowTimer=setTimeout(function(){el.classList.remove("is-glowing");},2100);
 }
-function glowWhenInView(){
-var el=$("audit");
+function glowWhenAtTop(){
 clearTimeout(glowWait);
 var started=false;
 function check(){
-var r=el.getBoundingClientRect();
-if(r.top>=-40&&r.top<window.innerHeight*0.6)start();
+if(window.scrollY<=2)start();
 }
 function start(){
 if(started)return;
@@ -536,7 +539,7 @@ if("onscrollend" in window)window.addEventListener("scrollend",check,{once:true}
 glowWait=setTimeout(start,motion.matches?50:1100);
 check();
 }
-if(location.hash==="#audit")window.addEventListener("load",function(){setTimeout(glowWhenInView,150);});
+if(location.hash==="#audit")window.addEventListener("load",function(){setTimeout(function(){scrollToTop();glowWhenAtTop();},150);});
 
 show(1);
 })();
