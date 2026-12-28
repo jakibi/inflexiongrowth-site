@@ -36,23 +36,106 @@ p{margin:0;color:var(--soft);text-wrap:pretty}a{color:inherit}
 .phone{cursor:pointer}
 .mail a[href^="mailto:"],.two a[href^="mailto:"],.two a[href*="tally.so"]{text-decoration:underline;text-underline-offset:3px}
 @media (prefers-reduced-motion:no-preference){
-.phone{transform:none;rotate:2deg;transition:rotate .45s cubic-bezier(.22,1,.36,1);animation:phoneFloat 6s ease-in-out infinite}
+.phone{rotate:2deg;transition:rotate .45s cubic-bezier(.22,1,.36,1),transform .5s cubic-bezier(.22,1,.36,1);animation:phoneFloat 6s ease-in-out infinite}
 .phone:hover{rotate:0deg}
 @keyframes phoneFloat{0%,100%{translate:0 0}50%{translate:0 -4px}}
 #snd.pulse{animation:sndPulse 2.2s ease-out infinite}
 @keyframes sndPulse{0%{box-shadow:0 0 0 0 rgba(240,138,75,.6)}70%{box-shadow:0 0 0 11px rgba(240,138,75,0)}100%{box-shadow:0 0 0 0 rgba(240,138,75,0)}}
-.rv{opacity:0;translate:0 16px;transition:opacity .45s cubic-bezier(.22,1,.36,1),translate .45s cubic-bezier(.22,1,.36,1);transition-delay:var(--d,0ms)}
-.rv.is-visible{opacity:1;translate:0 0}
+.rv{opacity:0;translate:0 24px;scale:.96;transition:opacity .7s cubic-bezier(.22,1,.36,1),translate .7s cubic-bezier(.22,1,.36,1),scale .7s cubic-bezier(.22,1,.36,1);transition-delay:var(--d,0ms)}
+.rv.is-visible{opacity:1;translate:0 0;scale:1}
 }
 .cv img{transition:transform .4s ease}
-@media (hover:hover){.st li:hover .cv img{transform:scale(1.04)}}
+@media (hover:hover){.st li:hover .cv img{transform:scale(1.07)}}
 .pts>div{border-top:2px solid transparent;padding:12px 10px 10px;margin:-12px -10px -10px;border-radius:12px;transition:border-color .3s,background-color .3s,box-shadow .3s}
 .pts>div.on{border-top-color:var(--orange);background:color-mix(in srgb,var(--orange) 7%,transparent)}
 .tl>div{transition:box-shadow .3s,opacity .3s}
 .tl>div.on{box-shadow:0 0 0 3px var(--olight),0 0 22px rgba(240,138,75,.45)}
 </style>
+<style>
+@property --ba{syntax:"<angle>";inherits:false;initial-value:0deg}
+/* Richer motion pass (Dec 27). Everything below is gated on no-preference or has a static default; reduced motion shows the page fully visible and still. */
+#sp{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;pointer-events:none;background:linear-gradient(90deg,var(--orange),var(--olight));transform:scaleX(var(--spp,0));transform-origin:0 50%;will-change:transform}
+.pw{position:relative;width:min(306px,84%);aspect-ratio:9/16}
+.pw .phone{width:100%;height:100%}
+@media (prefers-reduced-motion:no-preference){.pw .phone{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}}
+.b .ar{display:inline-block;margin-left:.3em;transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.more s{position:relative;text-decoration:none}
+.more s::after{content:"";position:absolute;left:-3%;right:-3%;top:54%;height:2.5px;border-radius:2px;background:var(--olight);transform-origin:0 50%}
+.tlp{position:relative;height:4px;margin-top:14px;border-radius:4px;background:color-mix(in srgb,var(--ink) 12%,transparent)}
+.tlp i{position:absolute;inset:0;border-radius:4px;background:linear-gradient(90deg,var(--orange),var(--olight));transform:scaleX(var(--tp,0));transform-origin:0 50%}
+.tlp b{position:absolute;top:50%;left:calc(var(--tp,0)*100%);width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--olight);box-shadow:0 0 0 4px rgba(240,138,75,.25),0 0 16px rgba(240,138,75,.7)}
+.tlp u{position:absolute;top:-3px;width:2px;height:10px;background:var(--cream);opacity:.9}
+.tl>div,.pts>div{cursor:pointer}
+@media (prefers-reduced-motion:no-preference){
+/* 1. hero entrance */
+html.mo .hero .lab{animation:hIn .55s cubic-bezier(.22,1,.36,1) .04s both}
+html.mo .hero h1{animation:hIn .65s cubic-bezier(.22,1,.36,1) .1s both}
+html.mo .hero h1 .hl{animation:hlIn .5s cubic-bezier(.22,1,.36,1) .4s both}
+html.mo .hero .lead{animation:hIn .6s cubic-bezier(.22,1,.36,1) .2s both}
+html.mo .hero .btns{animation:hIn .55s cubic-bezier(.22,1,.36,1) .3s both}
+html.mo .hero .fine{animation:hIn .5s cubic-bezier(.22,1,.36,1) .38s both}
+html.mo header .in{animation:hFade .6s ease-out both}
+html.mo .stage{animation:stIn .75s cubic-bezier(.22,1,.36,1) .14s both}
+html.mo .note{animation:hFade .4s ease-out .65s both}
+@keyframes hIn{from{opacity:0;translate:0 22px;filter:blur(6px)}to{opacity:1;translate:0 0;filter:blur(0)}}
+@keyframes hlIn{from{opacity:0;translate:0 10px;rotate:-8deg}to{opacity:1;translate:0 0;rotate:0deg}}
+@keyframes hFade{from{opacity:0}to{opacity:1}}
+@keyframes stIn{from{opacity:0;translate:0 40px;scale:.94}to{opacity:1;translate:0 0;scale:1}}
+/* 3. parallax wrapper */
+.pw{translate:0 var(--ppy,0px);will-change:translate}
+/* 4. CTA polish */
+.b{position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.b:active{transform:translateY(0) scale(.98)}
+.b:hover .ar{transform:translateX(4px)}
+.b.dark::after,.b.or::after,.b.go::after{content:"";position:absolute;top:0;bottom:0;left:0;width:45%;pointer-events:none;background:linear-gradient(105deg,transparent,rgba(255,255,255,.32),transparent);transform:translateX(-160%) skewX(-18deg);animation:glint 6s cubic-bezier(.4,0,.2,1) 2.2s infinite}
+.b.dark:hover::after,.b.or:hover::after,.b.go:hover::after{animation:sweep .8s cubic-bezier(.22,1,.36,1) both}
+@keyframes glint{0%{transform:translateX(-160%) skewX(-18deg)}14%{transform:translateX(340%) skewX(-18deg)}100%{transform:translateX(340%) skewX(-18deg)}}
+@keyframes sweep{from{transform:translateX(-160%) skewX(-18deg)}to{transform:translateX(340%) skewX(-18deg)}}
+/* 6. pricing */
+.pr>div{transition:translate .35s cubic-bezier(.22,1,.36,1),box-shadow .35s,border-color .35s}
+.more s::after{transform:scaleX(0);transition:transform .7s cubic-bezier(.65,0,.35,1) .55s}
+.price.seen .more s::after{transform:scaleX(1)}
+.two{position:relative}
+.two::before{content:"";position:absolute;inset:-2px;border-radius:30px;padding:2px;pointer-events:none;background:conic-gradient(from var(--ba,0deg),transparent 0 70%,rgba(240,138,75,.95) 85%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude;animation:spin 7s linear infinite}
+@keyframes spin{to{--ba:360deg}}
+.more.sale i{animation:badge 2.6s ease-in-out infinite;transform-origin:0 50%}
+@keyframes badge{0%,100%{scale:1;opacity:1}50%{scale:1.06;opacity:.82}}
+@media (hover:hover){
+.pr>div:hover{translate:0 -6px;box-shadow:0 22px 50px rgba(0,0,0,.45),0 0 0 1px rgba(240,138,75,.35)}
+.pr>.two:hover{border-color:rgba(240,138,75,.6)}
+}
+/* 7. style cards */
+.cv{transition:box-shadow .4s,translate .4s cubic-bezier(.22,1,.36,1)}
+.cv img{transition:transform .7s cubic-bezier(.22,1,.36,1)}
+.cv b{transition:translate .45s cubic-bezier(.22,1,.36,1)}
+.st li h3{transition:color .3s}
+@media (hover:hover){
+.st li:hover .cv{translate:0 -4px;box-shadow:0 0 0 2px var(--olight),0 18px 36px rgba(0,0,0,.22)}
+.st li:hover .cv b{translate:0 -6px}
+.st li:hover h3{color:var(--otext)}
+.tl>div:hover{box-shadow:0 0 0 2px var(--olight)}
+}
+/* 8. FAQ + dividers */
+summary::after{display:inline-block;transition:transform .35s cubic-bezier(.22,1,.36,1)}
+details[open] summary::after{transform:rotate(45deg)}
+summary{transition:color .25s}
+summary:hover{color:var(--otext)}
+details>p{overflow:hidden}
+.how li,.faq details,.faq details:last-child,footer{position:relative}
+.how li{border-top-color:transparent}.how li:first-child{border-color:transparent}
+.faq details{border-top-color:transparent}.faq details:last-child{border-bottom-color:transparent}
+footer{border-top-color:transparent}
+.how li::before,.faq details::before,footer::before,.faq details:last-child::after{content:"";position:absolute;left:0;right:0;top:-2px;height:2px;background:var(--line);transform-origin:0 50%;transition:transform .9s cubic-bezier(.22,1,.36,1) var(--d,0ms)}
+.how li:first-child::before{background:var(--ink)}
+.faq details:last-child::after{top:auto;bottom:-2px}
+html.mo .how li::before,html.mo .faq details::before,html.mo footer::before,html.mo .faq details:last-child::after{transform:scaleX(0)}
+html.mo .how li.dl::before,html.mo .faq details.dl::before,html.mo footer.dl::before,html.mo .faq details.dl:last-child::after{transform:scaleX(1)}
+}
+</style>
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('mo')</script>
 </head>
 <body>
+<div id="sp" aria-hidden="true"></div>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="mk" viewBox="60 195 1135 890"><path fill="#fff" d="M1184 205 L870 205 C740 205 680 270 635 370 L465 815 C420 910 360 978 275 978 L110 978 L70 1073 L380 1073 C500 1073 570 990 612 895 L795 440 C830 350 900 300 975 300 L1148 300 Z"/></symbol>
@@ -95,12 +178,12 @@ h1{font-size:clamp(38px,6vw,68px);letter-spacing:-.035em}.lead{font-size:clamp(1
 <p class="lab">[ FOR CASITA BUILDERS ]</p>
 <h1>Your finished casitas, turned into <span class="hl">video.</span></h1>
 <p class="lead">Send me photos of a project you've built. I'll turn them into a short vertical video you can post on Instagram, Facebook and TikTok. Your first one is free, and nobody has to come film.</p>
-<div class="btns"><a class="b dark" href="https://tally.so/r/7XolM6" target="_blank" rel="noopener">Get my free video →</a><a class="b out" href="#price">See pricing</a></div>
+<div class="btns"><a class="b dark" href="https://tally.so/r/7XolM6" target="_blank" rel="noopener">Get my free video <span class="ar" aria-hidden="true">→</span></a><a class="b out" href="#price">See pricing</a></div>
 <p class="fine">One free video per company. No card needed.</p>
 </div>
 <figure class="stage grid" style="margin:0">
 <span class="note" role="button" tabindex="0" aria-label="Turn the sound on or off">turn the sound on ↓</span>
-<div class="phone"><video id="vid" src="casita-sample-v2.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Sample video: an empty backyard turns into a finished casita, then quick shots of the kitchen, bedroom, bathroom and patio, ending with a company name and phone number"></video>
+<div class="pw"><div class="phone"><video id="vid" src="casita-sample-v2.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Sample video: an empty backyard turns into a finished casita, then quick shots of the kitchen, bedroom, bathroom and patio, ending with a company name and phone number"></video>
 <div class="ui" aria-hidden="true">
 <div class="top"><span><em>Following</em>For you</span><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></div>
 <div class="act">
@@ -112,7 +195,7 @@ h1{font-size:clamp(38px,6vw,68px);letter-spacing:-.035em}.lead{font-size:clamp(1
 <div class="who"><div class="acc"><i><svg viewBox="0 0 24 24"><path d="M4 11l8-6 8 6v8H4Z"/></svg></i><span>yourcompany</span><u>Follow</u></div>
 <p>From empty backyard to finished casita. Want one? Call or text us.</p></div>
 <div class="bar"><b id="prog"></b></div>
-</div></div>
+</div></div></div>
 <figcaption><span class="ctl"><button id="snd" type="button">Turn sound on</button><button id="play" type="button">Pause</button></span><span>A sample I made. This casita is a 3D model. Yours will be your real project.</span></figcaption>
 </figure>
 </div></div>
@@ -133,6 +216,7 @@ h1{font-size:clamp(38px,6vw,68px);letter-spacing:-.035em}.lead{font-size:clamp(1
 <h3 class="tlh">How the sample at the top is put together</h3>
 <p class="sub">It's a before and after, about 20 seconds long. Other styles are cut differently, but they all end with your name and number.</p>
 <div class="tl" aria-hidden="true"><div><img src="s-before.jpg" alt=""></div><div><img src="s-hero.jpg" alt=""></div><div><img src="s-living.jpg" alt=""><img src="s-kitchen.jpg" alt=""><img src="s-bed.jpg" alt=""><img src="s-bath.jpg" alt=""><img src="s-patio.jpg" alt=""></div><div class="e">Your name and number</div></div>
+<div class="tlp" aria-hidden="true"><i></i><u style="left:9.5%"></u><u style="left:23.8%"></u><u style="left:71.4%"></u><b></b></div>
 <div class="pts">
 <div><b>0–2 sec</b><h3>The empty yard</h3><p>Opens on the "before," with one line that makes people wait for the "after."</p></div>
 <div><b>2–5 sec</b><h3>The reveal</h3><p>The finished casita from the same spot, with your company name on screen early.</p></div>
@@ -169,9 +253,9 @@ h1{font-size:clamp(38px,6vw,68px);letter-spacing:-.035em}.lead{font-size:clamp(1
 <p class="lab">[ PRICE ]</p>
 <h2>Your first video is <span class="hl">free.</span></h2>
 <div class="pr">
-<div class="grid"><h3>First video</h3><div class="big">$0</div><ul><li>One project, about 20 seconds</li><li>Captions, music and your contact details</li><li>One round of changes</li><li>Back within 24 hours</li></ul><a class="b fr" href="https://tally.so/r/7XolM6" target="_blank" rel="noopener">Get my free video →</a></div>
-<div class="two"><h3>After that</h3><div class="more"><b>$149</b><span>one video</span><a class="b ln" href="https://whop.com/checkout/plan_AXh8YEOYJ2ctK" target="_blank" rel="noopener">Buy one video →</a></div>
-<div class="more"><i>Launch sale</i><b>$249</b><s>$399</s><span>three videos, $83 each</span><a class="b or" href="https://whop.com/checkout/plan_irwg6xcN6vq6h" target="_blank" rel="noopener">Buy three for $249 →</a></div>
+<div class="grid"><h3>First video</h3><div class="big">$0</div><ul><li>One project, about 20 seconds</li><li>Captions, music and your contact details</li><li>One round of changes</li><li>Back within 24 hours</li></ul><a class="b fr" href="https://tally.so/r/7XolM6" target="_blank" rel="noopener">Get my free video <span class="ar" aria-hidden="true">→</span></a></div>
+<div class="two"><h3>After that</h3><div class="more"><b>$149</b><span>one video</span><a class="b ln" href="https://whop.com/checkout/plan_AXh8YEOYJ2ctK" target="_blank" rel="noopener">Buy one video <span class="ar" aria-hidden="true">→</span></a></div>
+<div class="more sale"><i>Launch sale</i><b>$249</b><s>$399</s><span>three videos, $83 each</span><a class="b or" href="https://whop.com/checkout/plan_irwg6xcN6vq6h" target="_blank" rel="noopener">Buy three for $249 <span class="ar" aria-hidden="true">→</span></a></div>
 <p>Same video, faster. Photos and payment in by 2 PM Phoenix time, back the same day. Same-day for 1 video (by 2 PM Phoenix time); within 24 hours for the 3-pack. After you check out, send your photos through the <a href="https://tally.so/r/7XolM6" target="_blank" rel="noopener">upload form</a> or email them to <a href="mailto:jakob@inflexiongrowth.com">jakob@inflexiongrowth.com</a>.</p></div>
 </div>
 <p class="ads"><b>Want homeowners to see it?</b> I also run Facebook and Instagram ads for local businesses. If you like your video, ask me about putting it in front of Phoenix-area homeowners.</p>
@@ -181,7 +265,7 @@ h1{font-size:clamp(38px,6vw,68px);letter-spacing:-.035em}.lead{font-size:clamp(1
 .faq .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}
 details{border-top:2px solid var(--line)}details:last-child{border-bottom:2px solid var(--line)}
 summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font:800 20px/1.25 var(--display);letter-spacing:-.01em}summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:26px;line-height:1;color:var(--otext)}details[open] summary::after{content:"–"}details p{padding:0 32px 22px 0}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--otext)}details p{padding:0 32px 22px 0}
 @media(max-width:760px){.faq .in{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="faq"><div class="in">
@@ -208,7 +292,7 @@ footer{border-top:2px solid var(--line);padding-block:30px;font-size:15px}footer
 <section class="start" id="start"><div class="in"><div class="box">
 <div><p class="lab">[ FREE VIDEO ]</p><h2>Send me your best <span class="hl">project.</span></h2><p>Upload your photos and I'll make you a video, free. One per company.</p></div>
 <div class="mail"><h3>Have these ready</h3><ul><li>8 to 15 photos of one casita</li><li>Your name, business, email and phone</li><li>Your website or Instagram, if you have one</li></ul>
-<a class="b go" href="https://tally.so/r/7XolM6" target="_blank" rel="noopener">Request my free video →</a>
+<a class="b go" href="https://tally.so/r/7XolM6" target="_blank" rel="noopener">Request my free video <span class="ar" aria-hidden="true">→</span></a>
 <a class="b out" href="https://cal.com/inflexion-strategy-call/15min" target="_blank" rel="noopener">Book a 15-min call first</a>
 <p class="q">Want it the same day, or already had your free one? <a href="#price">Buy one for $149 or three for $249</a>. Questions? <strong><a href="mailto:jakob@inflexiongrowth.com">jakob@inflexiongrowth.com</a></strong></p></div>
 </div></div></section>
@@ -251,6 +335,53 @@ todo.forEach(e=>io.observe(e));
 setTimeout(()=>todo.forEach(e=>{if(e.getBoundingClientRect().top<innerHeight)e.classList.add('is-visible')}),2500);
 addEventListener('beforeprint',()=>todo.forEach(e=>e.classList.add('is-visible')));
 }
+/* Richer motion pass */
+const mo=document.documentElement.classList.contains('mo');
+const spEl=$('sp'),pw=document.querySelector('.pw'),tlp=document.querySelector('.tlp');
+let raf=0;
+const frame=()=>{raf=0;
+const max=document.documentElement.scrollHeight-innerHeight;
+if(spEl)spEl.style.setProperty('--spp',(max>0?Math.min(1,Math.max(0,scrollY/max)):0).toFixed(4));
+if(mo&&pw){const r=pw.getBoundingClientRect();if(r.bottom>-200&&r.top<innerHeight+200){const c=(r.top+r.height/2-innerHeight/2)/innerHeight;pw.style.setProperty('--ppy',(-c*46).toFixed(1)+'px')}}
+};
+const kick=()=>{if(!raf)raf=requestAnimationFrame(frame)};
+addEventListener('scroll',kick,{passive:true});addEventListener('resize',kick);frame();
+if(tlp){const tp=()=>{const d=v.duration||21;tlp.style.setProperty('--tp',Math.min(1,v.currentTime/d).toFixed(4))};
+v.addEventListener('timeupdate',tp);v.addEventListener('seeked',tp);v.addEventListener('loadedmetadata',tp);
+const loop=()=>{tp();if(!v.paused)requestAnimationFrame(loop)};v.addEventListener('play',()=>requestAnimationFrame(loop));tp()}
+const starts=[0,2,5,15];
+[tl,pts].forEach(arr=>arr.forEach((e,k)=>{e.title='Jump to this part of the sample';e.addEventListener('click',()=>{v.currentTime=starts[k]+0.01;if(v.paused&&!rm)v.play().catch(()=>{});})}));
+pts.forEach((e,k)=>{e.tabIndex=0;e.setAttribute('role','button');e.setAttribute('aria-label','Play the sample from '+e.querySelector('b').textContent);e.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();e.click()}})});
+if(mo){
+if(matchMedia('(hover:hover) and (pointer:fine)').matches&&phone&&pw){
+pw.addEventListener('pointermove',e=>{const r=pw.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;phone.style.transition='transform .12s ease-out';phone.style.setProperty('--ry',(Math.max(-.5,Math.min(.5,x))*8).toFixed(2)+'deg');phone.style.setProperty('--rx',(-Math.max(-.5,Math.min(.5,y))*8).toFixed(2)+'deg')});
+pw.addEventListener('pointerleave',()=>{phone.style.transition='';phone.style.setProperty('--rx','0deg');phone.style.setProperty('--ry','0deg')});
+}
+const price=document.querySelector('.price');
+if(price&&'IntersectionObserver' in window){const po=new IntersectionObserver(en=>{if(en.some(x=>x.isIntersecting)){price.classList.add('seen');po.disconnect()}},{threshold:.25});po.observe(price)}else if(price)price.classList.add('seen');
+const lines=[...document.querySelectorAll('.how li,.faq details,footer')];
+if('IntersectionObserver' in window){const lo=new IntersectionObserver(en=>{for(const x of en){if(x.isIntersecting){x.target.classList.add('dl');lo.unobserve(x.target)}}},{threshold:0});
+lines.forEach((e,i)=>{e.style.setProperty('--d',(e.parentElement&&e.parentElement.tagName==='OL'?[...e.parentElement.children].indexOf(e)*90:0)+'ms');lo.observe(e)});
+setTimeout(()=>lines.forEach(e=>{if(e.getBoundingClientRect().top<innerHeight)e.classList.add('dl')}),3000);
+addEventListener('beforeprint',()=>lines.forEach(e=>e.classList.add('dl')));
+}else lines.forEach(e=>e.classList.add('dl'));
+document.querySelectorAll('.faq details').forEach(d=>{
+const sum=d.querySelector('summary'),body=d.querySelector('p');let anim=null;
+sum.addEventListener('click',e=>{
+e.preventDefault();
+if(anim)anim.cancel();
+const ease='cubic-bezier(.22,1,.36,1)';
+if(d.open){const h=body.offsetHeight;
+anim=body.animate([{height:h+'px',opacity:1,translate:'0 0'},{height:'0px',opacity:0,translate:'0 -6px'}],{duration:300,easing:ease});
+d.classList.add('closing');
+anim.onfinish=()=>{d.open=false;d.classList.remove('closing');anim=null};
+}else{d.open=true;const h=body.offsetHeight;
+anim=body.animate([{height:'0px',opacity:0,translate:'0 -6px'},{height:h+'px',opacity:1,translate:'0 0'}],{duration:360,easing:ease});
+anim.onfinish=()=>{anim=null};
+}});
+});
+}
+
 }
 
 </script>
