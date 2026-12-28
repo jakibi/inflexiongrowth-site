@@ -54,7 +54,7 @@ function reveal(){
     all(auto).forEach(function(el){if(!el.hasAttribute("data-rv")&&el.getBoundingClientRect().top>vh*0.9)el.setAttribute("data-rv","");});
   }
   var items=all("[data-rv],.reveal");
-  function show(el){el.classList.add("is-in","in");}
+  function show(el){el.classList.add("is-in");if(el.classList.contains("reveal"))el.classList.add("in");}
   if(reduce||!hasIO||!root.classList.contains("js")){items.forEach(show);return;}
   var io=new IntersectionObserver(function(entries){
     var hit=entries.filter(function(e){return e.isIntersecting;}).sort(function(a,b){
