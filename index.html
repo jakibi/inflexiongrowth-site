@@ -138,14 +138,6 @@ whop.track("page");
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does it cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It's $300 one-time for setup, which is credited toward your first 6 leads. After that it's $50 per qualified lead, the same price in every trade. There's no monthly management fee. Ad spend is separate and goes straight to Meta."
-      }
-    },
-    {
-      "@type": "Question",
       "name": "Who pays for the ads?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -154,26 +146,10 @@ whop.track("page");
     },
     {
       "@type": "Question",
-      "name": "What counts as a qualified lead?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A real person with a working phone number, inside your service area, asking about a service you offer, and not a duplicate. Those are the only leads I bill."
-      }
-    },
-    {
-      "@type": "Question",
       "name": "Could I get a surprise bill?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Leads are capped at 30 a month to start. If you want more, tell me and I'll raise the cap. I bill weekly and attach the lead sheet, so you can see every lead you're paying for."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What if a lead is bad?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Dispute it within 48 hours. Disputed leads aren't billed."
       }
     },
     {
@@ -198,22 +174,6 @@ whop.track("page");
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "You do. The ad account, the Facebook Page and the pixel stay in your name. I work in them with partner access."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do I need a new website?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. You can start with ads alone. If your site is losing the leads I send, I'll tell you, and I can build or fix it as an add-on. Starter Site is $1,500 total and Growth Site is $3,000 total, each with a 50% deposit to start."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long does a website take?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "About 2 weeks once I have your photos, services and logins, with up to 3 rounds of revisions. The timeline comes in writing with the price. Website Care is $150 a month after launch and includes hosting and a reasonable amount of small edits. It takes 30 days notice to cancel."
       }
     },
     {
@@ -330,7 +290,7 @@ summary::-webkit-details-marker{display:none}details[open] .faq-ic{transform:rot
 .hero-points li::before{content:"";position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:#C2410C}
 .hero-points li::after{content:"";position:absolute;left:8px;top:4px;width:4px;height:9px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
 .hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}.hero-cta a{text-decoration:none;border:2px solid #16181A;color:#16181A;padding:15px 26px;border-radius:999px;font-weight:600;font-size:16px}.hero-cta span{font-size:14px;color:#5A5E62}
-.hero-cta .btn-audit{background:#C2410C;border-color:#C2410C;color:#fff}.hero-cta .btn-audit:hover{background:#B23A0B;border-color:#B23A0B;color:#fff}
+@media (max-width:960px){.hero-cta{display:none}}.hero-cta .btn-audit{background:#C2410C;border-color:#C2410C;color:#fff}.hero-cta .btn-audit:hover{background:#B23A0B;border-color:#B23A0B;color:#fff}
 .hero-quiz .fa-card{max-width:none;margin:0;padding:28px;border-radius:28px;box-shadow:0 24px 60px rgba(22,24,26,.12)}
 .hero-quiz .fa-card .fa-title{margin-bottom:10px;font-size:28px}.hero-quiz .fa-lead{margin-bottom:14px;font-size:15px}.hero-quiz .fa-top{margin-bottom:14px}.hero-quiz .fa-q{margin-bottom:14px;font-size:22px}.hero-quiz .fa-js .fa-stage{min-height:320px}
 /* Wide: the text is centered against the card, and the card fills the full row height. Its min-height keeps it steady between steps. */
@@ -417,7 +377,7 @@ html.rv .grid-card[role="img"].go .g3>div:nth-child(2)>div:nth-child(4){animatio
 html.rv .grid-card[role="img"].go .g3>div:nth-child(2)>div:nth-child(5){animation-delay:1.3s}
 
 /* ===== Pay-per-lead redesign: pricing, example math ===== */
-.price-sec,.ex-sec{max-width:1280px;margin:0 auto;padding:36px 48px 72px}
+.price-sec,.ex-sec{max-width:1280px;margin:0 auto;padding:36px 48px 72px}.ex-sec{padding-top:72px}
 .price-head{max-width:760px;margin-bottom:36px}
 .price-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
 @media (min-width:961px){.price-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px;align-items:start}}
@@ -464,9 +424,8 @@ setTimeout(function(){if(!window.__rvOK)d.className=d.className.replace(/\brv\b/
 <nav class="nav-links" aria-label="Main" style="display:flex;gap:26px;font-size:15px;font-weight:500">
 <a href="#how" style="text-decoration:none">How it works</a>
 <a href="#pricing" style="text-decoration:none">Pricing</a>
-<a href="#leads" style="text-decoration:none">Qualified leads</a>
-<a href="#websites" style="text-decoration:none">Websites</a>
-<a href="#audit" style="text-decoration:none">Free audit</a>
+<a href="/websites/" style="text-decoration:none">Websites</a>
+<a href="/content/" style="text-decoration:none">Content</a>
 <a href="#faq" style="text-decoration:none">FAQ</a>
 </nav>
 <a class="btn btn-dark nav-cta" href="https://cal.com/inflexion-strategy-call/15min" style="text-decoration:none;background:#16181A;color:#F4F1EA;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center">Book a 15-min call</a>
@@ -822,10 +781,13 @@ show(1);
 <li>$300 setup, credited toward your first 6 leads</li>
 <li>$50 per qualified lead, the same in every trade</li>
 <li>Capped at 30 leads a month to start, so no surprise bills</li>
-<li>Dispute any lead within 48 hours and it isn't billed</li>
 </ul>
-<div class="hero-cta"><a class="btn btn-audit" href="https://cal.com/inflexion-strategy-call/15min">Book a free 15-min call</a><a class="btn btn-line" href="#audit">Or get a free video audit →</a><span>No pitch deck.</span></div>
+<div class="hero-cta"><a class="btn btn-line" href="https://cal.com/inflexion-strategy-call/15min">Rather talk? Book a 15-min call</a><span>No pitch deck.</span></div>
 </section>
+
+<!-- PROOF SLOT: hidden until there is real work to show. Add the video or review, then delete the word "hidden". Real clients only, with their OK.
+     Until then nothing here is visible to visitors. -->
+<section id="proof" class="pad" style="max-width:1280px;margin:0 auto;padding:24px 48px 56px" hidden></section>
 
 <!-- MARQUEE: trades and services. The second list is a copy for the seamless loop; keep both identical. -->
 <div class="mq">
@@ -899,90 +861,43 @@ show(1);
 <p class="label" style="margin:0 0 16px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;letter-spacing:0.12em;color:#B23A0B">[ HOW IT WORKS ]</p>
 <h2 class="sec-h reveal" style="margin:0 0 28px;font-family:Archivo,sans-serif;font-weight:900;font-size:56px;line-height:1;letter-spacing:-0.03em">Simple on purpose: <span class="hl">three steps.</span></h2>
 <ol class="how-steps">
-<li class="reveal"><span class="how-num" aria-hidden="true">01</span><div><h3>Setup</h3><p>I build your ads and lead form inside your own Meta account. The ad account, Page and pixel stay in your name. Setup is $300 one-time, credited toward your first 6 leads.</p><p>You pay Meta for ad spend directly. I recommend about $1,000 a month to start.</p></div></li>
+<li class="reveal"><span class="how-num" aria-hidden="true">01</span><div><h3>Setup</h3><p>I build your ads and lead form inside your own Meta account. The ad account, Page and pixel stay in your name. Setup is $300 one-time, credited toward your first 6 leads.</p></div></li>
 <li class="reveal"><span class="how-num" aria-hidden="true">02</span><div><h3>Leads go to your phone</h3><p>Homeowners in your service area fill out the form, and each lead is sent straight to you so you can call back fast.</p></div></li>
-<li class="reveal"><span class="how-num" aria-hidden="true">03</span><div><h3>You pay per qualified lead, weekly</h3><p>Each week I send one invoice with the lead sheet attached. It's $50 per qualified lead. Dispute any lead within 48 hours and it isn't billed.</p></div></li>
+<li class="reveal"><span class="how-num" aria-hidden="true">03</span><div><h3>You pay per qualified lead, weekly</h3><p>Each week I send one invoice with the lead sheet attached. It's $50 per qualified lead, and nothing for the junk.</p></div></li>
 </ol>
 </div>
 <div class="how-visual">
 <div class="reveal hand-flow" style="align-self:flex-start;display:flex;align-items:flex-end;gap:6px;margin:0 0 0 18px;position:relative;z-index:2;transform:rotate(-3deg)"><span class="hand" style="font-size:30px;color:#C2410C;white-space:nowrap">ad → lead → your phone.</span><svg aria-hidden="true" viewBox="0 0 60 44" style="width:46px;height:auto;flex:none;transform:rotate(10deg)"><path d="M5 6 C 22 2, 42 12, 48 34" fill="none" stroke="#C2410C" stroke-width="2.6" stroke-linecap="round"></path><path d="M38 29 L48 35 L52 24" fill="none" stroke="#C2410C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
-<div class="grid-card" role="img" aria-label="Example setup: an Instagram ad on a phone sends people to a lead form, and new leads show up on the business owner's phone." style="position:relative;aspect-ratio:1/1.06;border-radius:28px;overflow:hidden;container-type:inline-size">
-<div class="g1" style="position:absolute;left:7%;top:6%;width:80%;transform:rotate(-1.5deg)">
-<div style="margin-bottom:1.2cqw"><span style="font-family:'JetBrains Mono',monospace;font-size:1.9cqw;font-weight:700;letter-spacing:.08em;color:#F08A4B">02 · LEAD FORM</span></div>
-<div style="background:#F4F1EA;border-radius:2.4cqw;overflow:hidden;box-shadow:0 2.4cqw 5cqw rgba(0,0,0,.4);border:.6cqw solid #fff">
-<div style="display:flex;align-items:center;gap:1cqw;background:#16181A;padding:1.6cqw 2cqw"><span style="width:1.6cqw;height:1.6cqw;border-radius:50%;background:#F08A4B"></span><span style="width:1.6cqw;height:1.6cqw;border-radius:50%;background:#4A4F54"></span><span style="width:1.6cqw;height:1.6cqw;border-radius:50%;background:#4A4F54"></span><span style="margin-left:2cqw;flex:1;background:#2A2E32;border-radius:99px;padding:.6cqw 2cqw;font-family:'JetBrains Mono',monospace;font-size:1.9cqw;color:#A9AEB3">instant lead form</span></div>
-<div style="padding:3cqw 3.4cqw 3.6cqw;display:flex;flex-direction:column;gap:2cqw">
-<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-family:Archivo,sans-serif;font-weight:900;font-size:2.6cqw">Your Business</span><span style="background:#16181A;color:#fff;border-radius:99px;padding:.7cqw 2cqw;font-size:1.9cqw;font-weight:600">Call now</span></div>
-<p class="site-h" style="margin:1cqw 0 0;font-family:Archivo,sans-serif;font-weight:900;font-size:5.4cqw;line-height:1.02;letter-spacing:-.02em;max-width:85%">Get a free quote.</p>
-<div style="display:flex;gap:1.6cqw;margin-top:.6cqw"><span style="background:#C2410C;color:#fff;border-radius:99px;padding:1.2cqw 3cqw;font-size:2.2cqw;font-weight:600">Request quote</span><span style="border:.3cqw solid #16181A;border-radius:99px;padding:.9cqw 2.8cqw;font-size:2.2cqw;font-weight:600">Call me</span></div>
-<span style="display:block;width:62%;height:1.3cqw;border-radius:99px;background:#D9D2C3"></span><span style="display:block;width:44%;height:1.3cqw;border-radius:99px;background:#D9D2C3"></span>
-<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6cqw;margin-top:1cqw"><span style="height:9cqw;border-radius:1.6cqw;background:#E6DFD1"></span><span style="height:9cqw;border-radius:1.6cqw;background:#E6DFD1"></span><span style="height:9cqw;border-radius:1.6cqw;background:#E6DFD1"></span></div>
-</div>
-</div>
-</div>
-<div class="g2" style="position:absolute;left:4%;bottom:5%;width:34%;transform:rotate(-5deg)">
-<div style="margin-bottom:1.2cqw"><span style="font-family:'JetBrains Mono',monospace;font-size:1.9cqw;font-weight:700;letter-spacing:.08em;color:#F08A4B">01 · THE AD</span></div>
-<div style="background:#fff;border:1.2cqw solid #0F1112;border-radius:5cqw;overflow:hidden;box-shadow:0 2.6cqw 6cqw rgba(0,0,0,.5)">
-<div style="height:2.4cqw;display:flex;justify-content:center;padding-top:.6cqw"><span style="width:9cqw;height:1.3cqw;border-radius:99px;background:#0F1112"></span></div>
-<div style="padding:1.6cqw 2.2cqw 2.6cqw;display:flex;flex-direction:column;gap:1.6cqw">
-<div style="display:flex;align-items:center;gap:1.4cqw"><span style="width:4.4cqw;height:4.4cqw;border-radius:50%;background:#C2410C"></span><span style="display:flex;flex-direction:column"><span style="font-size:1.9cqw;font-weight:700">Your Business</span><span style="font-size:1.6cqw;color:#7A7F84">Sponsored</span></span></div>
-<div style="aspect-ratio:1/1;background:#EDE7DA;border-radius:1.6cqw;display:flex;align-items:flex-end;padding:2cqw"><span style="font-family:Archivo,sans-serif;font-weight:900;font-size:3.6cqw;line-height:1.02">Free quote this week.</span></div>
-<span style="background:#16181A;color:#fff;border-radius:1.2cqw;padding:1.2cqw;text-align:center;font-size:2cqw;font-weight:600">Learn more</span>
-</div>
-</div>
-</div>
-<div class="g3" style="position:absolute;right:4%;bottom:5%;width:46%;transform:rotate(3deg)">
-<div style="margin-bottom:1.2cqw;text-align:right"><span style="font-family:'JetBrains Mono',monospace;font-size:1.9cqw;font-weight:700;letter-spacing:.08em;color:#F08A4B">03 · YOUR PHONE</span></div>
-<div style="background:#fff;border-radius:2.6cqw;padding:2.4cqw;box-shadow:0 2.6cqw 6cqw rgba(0,0,0,.5);display:flex;flex-direction:column;gap:1.2cqw">
-<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:.4cqw"><span style="font-family:Archivo,sans-serif;font-weight:900;font-size:3cqw">Today</span><span style="font-family:'JetBrains Mono',monospace;font-size:1.7cqw;color:#8A9096">NEW LEADS</span></div>
-<div style="display:flex;align-items:center;justify-content:space-between;gap:1.5cqw;padding:1.4cqw 1.8cqw;border-radius:1.6cqw;background:#fff;border:1px solid #ECE6D9"><span style="display:flex;gap:1.6cqw;align-items:baseline"><span style="font-family:'JetBrains Mono',monospace;font-size:1.9cqw;font-weight:700;color:#8A9096;width:5cqw">9:04</span><span style="font-size:2.3cqw;font-weight:600">AC repair</span></span><span style="background:#16181A;color:#fff;border-radius:99px;padding:.6cqw 1.8cqw;font-size:1.9cqw;font-weight:600">New</span></div><div style="display:flex;align-items:center;justify-content:space-between;gap:1.5cqw;padding:1.4cqw 1.8cqw;border-radius:1.6cqw;background:#fff;border:1px solid #ECE6D9"><span style="display:flex;gap:1.6cqw;align-items:baseline"><span style="font-family:'JetBrains Mono',monospace;font-size:1.9cqw;font-weight:700;color:#8A9096;width:5cqw">10:12</span><span style="font-size:2.3cqw;font-weight:600">Roof repair</span></span><span style="background:#16181A;color:#fff;border-radius:99px;padding:.6cqw 1.8cqw;font-size:1.9cqw;font-weight:600">New</span></div><div class="ping2" style="display:flex;align-items:center;justify-content:space-between;gap:1.5cqw;padding:1.4cqw 1.8cqw;border-radius:1.6cqw;background:#FBEDE4;border:1px solid #ECE6D9"><span style="display:flex;gap:1.6cqw;align-items:baseline"><span style="font-family:'JetBrains Mono',monospace;font-size:1.9cqw;font-weight:700;color:#8A9096;width:5cqw">11:47</span><span style="font-size:2.3cqw;font-weight:600">Water heater</span></span><span style="background:#C2410C;color:#fff;border-radius:99px;padding:.6cqw 1.8cqw;font-size:1.9cqw;font-weight:700">New</span></div><div style="display:flex;align-items:center;justify-content:space-between;gap:1.5cqw;padding:1.4cqw 1.8cqw;border-radius:1.6cqw;background:#fff;border:1px solid #ECE6D9"><span style="display:flex;gap:1.6cqw;align-items:baseline"><span style="font-family:'JetBrains Mono',monospace;font-size:1.9cqw;font-weight:700;color:#8A9096;width:5cqw">1:20</span><span style="font-size:2.3cqw;font-weight:600">Pool service</span></span><span style="border:.25cqw dashed #B9B2A4;color:#7A7F84;border-radius:99px;padding:.4cqw 1.6cqw;font-size:1.9cqw;font-weight:600">New</span></div>
-</div>
-</div>
-</div>
+<img src="assets/services/how.jpg" width="1200" height="1260" loading="lazy" decoding="async" alt="Example setup on three phones: 1, an Instagram ad for AC repair. 2, a short quote form. 3, the new leads on the business owner's phone." style="display:block;width:100%;height:auto;border-radius:28px">
 <p style="margin:0;font-family:'JetBrains Mono',monospace;font-size:11px;color:#5A5E62">Example setup, not a real client.</p>
 </div>
 </section>
 
-<!-- PRICING -->
-<section id="pricing" class="pad price-sec">
-<div class="price-head"><p class="label" style="margin:0 0 16px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;letter-spacing:0.12em;color:#B23A0B">[ PRICING ]</p>
-<h2 class="sec-h reveal" style="margin:0;font-family:Archivo,sans-serif;font-weight:900;font-size:60px;line-height:1;letter-spacing:-0.03em">$300 to start. <span class="hl">$50 a lead</span> after that.</h2>
-<p class="reveal" style="margin:18px 0 0;font-size:18px;line-height:1.55;color:#3A3D40;max-width:620px">No monthly management fee. If I don't send leads, there are no per-lead fees to pay. Ad spend is separate and goes to Meta, not me.</p>
-</div>
-<div class="price-grid">
+<!-- PRICING + QUALIFIED LEADS -->
+<style>
+.pl-in{max-width:1280px;margin:0 auto;padding:72px 48px;box-sizing:border-box}.pl-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px;align-items:center}
+#pricing .price-card{box-shadow:0 0 0 1px #3A3D40}.pl-q h3{margin:0 0 18px;font-family:Archivo,sans-serif;font-weight:800;font-size:30px;line-height:1.1;letter-spacing:-.02em}
+.pl-q ul{list-style:none;margin:0;padding:0}.pl-q li{position:relative;padding:14px 0 14px 44px;border-top:1px solid #3A3D40;font-size:18px;font-weight:600;line-height:1.4}.pl-q li::before{content:"";position:absolute;left:0;top:13px;width:27px;height:27px;border-radius:50%;background:#C2410C}.pl-q li::after{content:"";position:absolute;left:10px;top:19px;width:5px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.pl-d{margin:18px 0 0;padding:16px 20px;border-radius:18px;background:#2A2E32;font-size:17px;line-height:1.5;color:#F4F1EA}.pl-d b{color:#F08A4B}
+.pl-t{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}.pl-t li{border-top:2px solid #F4F1EA;padding-top:14px;font-size:15px;line-height:1.5;color:#C9CDD1}.pl-t b{display:block;margin-bottom:4px;font-family:Archivo,sans-serif;font-weight:800;font-size:19px;color:#F4F1EA}
+@media(max-width:960px){.pl-grid{grid-template-columns:minmax(0,1fr);gap:32px}.pl-t{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:820px){.pl-in{padding:48px 18px}.pl-q h3{font-size:23px}.pl-q li{font-size:16px;padding-block:12px}.pl-q li::before{top:10px}.pl-q li::after{top:16px}.pl-d{font-size:15px}.pl-t{gap:20px 16px;margin-top:32px}.pl-t li{font-size:14px}.pl-t b{font-size:17px}}
+</style>
+<section id="pricing" class="glow-dark" style="background-color:#16181A;color:#F4F1EA">
+<div class="pl-in">
+<div class="price-head"><p class="label" style="margin:0 0 16px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;letter-spacing:0.12em;color:#F08A4B">[ PRICING ]</p>
+<h2 class="sec-h reveal" style="margin:0;font-family:Archivo,sans-serif;font-weight:900;font-size:60px;line-height:1;letter-spacing:-0.03em">$300 to start. <span class="hl-d">$50 a lead</span> after that.</h2>
+<p class="reveal" style="margin:18px 0 0;font-size:18px;line-height:1.55;color:#C9CDD1;max-width:620px">No monthly management fee. If I don't send leads, there are no per-lead fees to pay.</p></div>
+<div class="pl-grid">
 <div class="grid-card price-card reveal">
 <div><p class="price-tag">SETUP, ONE-TIME</p><p class="price-big">$300</p><p class="price-sub">Credited toward your first 6 leads.</p></div>
 <div class="price-line"></div>
-<div><p class="price-tag">PER QUALIFIED LEAD</p><p class="price-big">$50</p><p class="price-sub">The same price in every trade. Billed weekly.</p></div>
-<a class="btn" href="https://cal.com/inflexion-strategy-call/15min" style="text-decoration:none;align-self:flex-start;background:#C2410C;color:#fff;padding:16px 26px;border-radius:999px;font-weight:600;font-size:16px">Book a free 15-min call →</a>
+<div><p class="price-tag">PER QUALIFIED LEAD</p><p class="price-big">$50</p><p class="price-sub">The same price in every trade.</p></div>
+<a class="btn" href="#audit" style="text-decoration:none;align-self:flex-start;background:#C2410C;color:#fff;padding:16px 26px;border-radius:999px;font-weight:600;font-size:16px">Get my free audit →</a>
 </div>
-<ul class="price-terms reveal">
-<li><b>Ad spend</b><span>You pay Meta directly from your own ad account. I recommend about $1,000 a month to start. This is separate from my fees.</span></li>
-<li><b>Monthly cap</b><span>Up to 30 leads a month to start, so there are no surprise bills. Want more? Tell me and I'll raise it.</span></li>
-<li><b>Billing</b><span>One invoice a week, with the lead sheet attached so you can see every lead.</span></li>
-<li><b>Disputes</b><span>Dispute any lead within 48 hours and it isn't billed.</span></li>
-<li><b>Your accounts</b><span>The ad account, Facebook Page and pixel stay in your name.</span></li>
-<li><b>Agreement</b><span>No long-term contract. Either side can cancel with 7 days' written notice. It's all in a written service agreement you'll see before you pay.</span></li>
-</ul>
+<div class="pl-q reveal" id="leads"><h3>You only pay when a lead is all five:</h3><ul><li>A real person, not a fake or junk entry</li><li>A working phone number</li><li>Inside your service area</li><li>Asking about a service you actually offer</li><li>Not a duplicate</li></ul>
+<p class="pl-d"><b>Got a bad one?</b> Dispute it within 48 hours and it isn't billed.</p></div>
 </div>
-</section>
-
-<!-- QUALIFIED LEADS -->
-<section id="leads" class="glow-dark" style="background-color:#16181A;color:#F4F1EA">
-<div class="pad work-in" style="max-width:1280px;margin:0 auto;padding:72px 48px">
-<div style="display:flex;flex-wrap:wrap;gap:16px 24px;justify-content:space-between;align-items:flex-end;margin-bottom:40px">
-<div><p class="label" style="margin:0 0 18px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;letter-spacing:0.12em;color:#F08A4B">[ WHAT COUNTS AS A LEAD ]</p>
-<h2 class="sec-h reveal work-h" style="margin:0;font-family:Archivo,sans-serif;font-weight:900;font-size:60px;line-height:1;letter-spacing:-0.03em">You only pay for <span class="hl-d">qualified</span> leads.</h2></div>
-<p class="reveal stats-note" style="margin:0;font-size:16px;line-height:1.55;color:#A9AEB3;max-width:340px">Every lead goes on a lead sheet you can see. If one doesn't meet these, tell me within 48 hours.</p>
-</div>
-<div class="stats-grid" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px">
-<div class="grid-card stat reveal" style="border-radius:24px;padding:22px 24px;display:flex;align-items:flex-start;gap:14px;box-shadow:0 0 0 1px #2E3236"><span class="stat-check" aria-hidden="true" style="flex:none;width:28px;height:28px;border-radius:50%;background:#C2410C;color:#F4F1EA;display:flex;align-items:center;justify-content:center;margin-top:1px"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l5 5 9-11"/></svg></span><p class="stat-l" style="margin:0;font-size:18px;line-height:1.4;font-weight:600;color:#F4F1EA">A real person, not a fake or junk entry</p></div>
-<div class="grid-card stat reveal" style="border-radius:24px;padding:22px 24px;display:flex;align-items:flex-start;gap:14px;box-shadow:0 0 0 1px #2E3236"><span class="stat-check" aria-hidden="true" style="flex:none;width:28px;height:28px;border-radius:50%;background:#C2410C;color:#F4F1EA;display:flex;align-items:center;justify-content:center;margin-top:1px"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l5 5 9-11"/></svg></span><p class="stat-l" style="margin:0;font-size:18px;line-height:1.4;font-weight:600;color:#F4F1EA">A working phone number</p></div>
-<div class="grid-card stat reveal" style="border-radius:24px;padding:22px 24px;display:flex;align-items:flex-start;gap:14px;box-shadow:0 0 0 1px #2E3236"><span class="stat-check" aria-hidden="true" style="flex:none;width:28px;height:28px;border-radius:50%;background:#C2410C;color:#F4F1EA;display:flex;align-items:center;justify-content:center;margin-top:1px"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l5 5 9-11"/></svg></span><p class="stat-l" style="margin:0;font-size:18px;line-height:1.4;font-weight:600;color:#F4F1EA">Inside your service area</p></div>
-<div class="grid-card stat reveal" style="border-radius:24px;padding:22px 24px;display:flex;align-items:flex-start;gap:14px;box-shadow:0 0 0 1px #2E3236"><span class="stat-check" aria-hidden="true" style="flex:none;width:28px;height:28px;border-radius:50%;background:#C2410C;color:#F4F1EA;display:flex;align-items:center;justify-content:center;margin-top:1px"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l5 5 9-11"/></svg></span><p class="stat-l" style="margin:0;font-size:18px;line-height:1.4;font-weight:600;color:#F4F1EA">Asking about a service you actually offer</p></div>
-<div class="grid-card stat reveal" style="border-radius:24px;padding:22px 24px;display:flex;align-items:flex-start;gap:14px;box-shadow:0 0 0 1px #2E3236"><span class="stat-check" aria-hidden="true" style="flex:none;width:28px;height:28px;border-radius:50%;background:#C2410C;color:#F4F1EA;display:flex;align-items:center;justify-content:center;margin-top:1px"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l5 5 9-11"/></svg></span><p class="stat-l" style="margin:0;font-size:18px;line-height:1.4;font-weight:600;color:#F4F1EA">Not a duplicate</p></div>
-<div class="grid-card stat reveal" style="border-radius:24px;padding:22px 24px;display:flex;align-items:flex-start;gap:14px;box-shadow:0 0 0 1px #2E3236"><span class="stat-check" aria-hidden="true" style="flex:none;width:28px;height:28px;border-radius:50%;background:#C2410C;color:#F4F1EA;display:flex;align-items:center;justify-content:center;margin-top:1px"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l5 5 9-11"/></svg></span><p class="stat-l" style="margin:0;font-size:18px;line-height:1.4;font-weight:600;color:#F4F1EA">Dispute any lead within 48 hours and it isn't billed</p></div>
-</div>
+<ul class="pl-t reveal"><li><b>Ad spend</b>You pay Meta directly from your own ad account. About $1,000 a month is a good start.</li><li><b>Monthly cap</b>Up to 30 leads a month to start. Want more? Tell me and I'll raise it.</li><li><b>Billing</b>One invoice a week, with the lead sheet attached.</li><li><b>Agreement</b>No long-term contract. Either side can cancel with 7 days' written notice.</li></ul>
 </div>
 </section>
 
@@ -998,7 +913,7 @@ show(1);
 <div class="ex-card reveal"><p class="ex-op">= ABOUT</p><p class="ex-num">~$90</p><p class="ex-cap">all-in cost per lead</p></div>
 <div class="ex-card ex-hi reveal"><p class="ex-op">IF YOU CLOSE 1 IN 10</p><p class="ex-num">~$900</p><p class="ex-cap">to land one job</p></div>
 </div>
-<p class="reveal" style="margin:22px 0 0;font-size:18px;line-height:1.55;color:#3A3D40;max-width:720px">Depending on your job size, the math can work. <a href="https://cal.com/inflexion-strategy-call/15min" style="font-weight:600;text-decoration:underline;text-underline-offset:3px">Book a free call</a> or <a href="#audit" style="font-weight:600;text-decoration:underline;text-underline-offset:3px">get a free video audit</a> to see if it makes sense for you.</p>
+<p class="reveal" style="margin:22px 0 0;font-size:18px;line-height:1.55;color:#3A3D40;max-width:720px">Depending on your job size, the math can work. <a href="#audit" style="font-weight:600;text-decoration:underline;text-underline-offset:3px">Get a free video audit</a> to see if it makes sense for you.</p>
 <div class="ex-note reveal"><p style="margin:0"><b>This is an example, not a result or a promise.</b> The $40 cost per lead, the 1-in-10 close rate and the job size are assumptions to show the math. Your real numbers will differ, and your actual cost per lead shows up after the first 1 to 2 weeks of ads.</p></div>
 </section>
 
@@ -1054,24 +969,12 @@ show(1);
 </div>
 <div style="flex:999 1 560px;min-width:0;border-top:2px solid #16181A">
 <details class="reveal faq-item" style="border-bottom:1px solid #CFC9BC" open>
-<summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>What does it cost?</span><span class="faq-ic" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#B23A0B">+</span></summary>
-<p class="fade" style="margin:0 0 26px;font-size:17px;line-height:1.6;color:#3A3D40;max-width:640px">It's $300 one-time for setup, which is credited toward your first 6 leads. After that it's $50 per qualified lead, the same price in every trade. There's no monthly management fee. Ad spend is separate and goes straight to Meta.</p>
-</details>
-<details class="reveal faq-item" style="border-bottom:1px solid #CFC9BC">
 <summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>Who pays for the ads?</span><span class="faq-ic" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#B23A0B">+</span></summary>
 <p class="fade" style="margin:0 0 26px;font-size:17px;line-height:1.6;color:#3A3D40;max-width:640px">You do, directly to Meta from your own ad account. I recommend about $1,000 a month to start. I never hold or carry your ad budget.</p>
 </details>
 <details class="reveal faq-item" style="border-bottom:1px solid #CFC9BC">
-<summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>What counts as a qualified lead?</span><span class="faq-ic" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#B23A0B">+</span></summary>
-<p class="fade" style="margin:0 0 26px;font-size:17px;line-height:1.6;color:#3A3D40;max-width:640px">A real person with a working phone number, inside your service area, asking about a service you offer, and not a duplicate. Those are the only leads I bill.</p>
-</details>
-<details class="reveal faq-item" style="border-bottom:1px solid #CFC9BC">
 <summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>Could I get a surprise bill?</span><span class="faq-ic" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#B23A0B">+</span></summary>
 <p class="fade" style="margin:0 0 26px;font-size:17px;line-height:1.6;color:#3A3D40;max-width:640px">No. Leads are capped at 30 a month to start. If you want more, tell me and I'll raise the cap. I bill weekly and attach the lead sheet, so you can see every lead you're paying for.</p>
-</details>
-<details class="reveal faq-item" style="border-bottom:1px solid #CFC9BC">
-<summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>What if a lead is bad?</span><span class="faq-ic" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#B23A0B">+</span></summary>
-<p class="fade" style="margin:0 0 26px;font-size:17px;line-height:1.6;color:#3A3D40;max-width:640px">Dispute it within 48 hours. Disputed leads aren't billed.</p>
 </details>
 <details class="reveal faq-item" style="border-bottom:1px solid #CFC9BC">
 <summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>What if you don't send any leads?</span><span class="faq-ic" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#B23A0B">+</span></summary>
@@ -1084,14 +987,6 @@ show(1);
 <details class="reveal faq-item" style="border-bottom:1px solid #CFC9BC">
 <summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>Who owns the accounts?</span><span class="faq-ic" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#B23A0B">+</span></summary>
 <p class="fade" style="margin:0 0 26px;font-size:17px;line-height:1.6;color:#3A3D40;max-width:640px">You do. The ad account, the Facebook Page and the pixel stay in your name. I work in them with partner access.</p>
-</details>
-<details class="reveal faq-item" style="border-bottom:1px solid #CFC9BC">
-<summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>Do I need a new website?</span><span class="faq-ic" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#B23A0B">+</span></summary>
-<p class="fade" style="margin:0 0 26px;font-size:17px;line-height:1.6;color:#3A3D40;max-width:640px">No. You can start with ads alone. If your site is losing the leads I send, I'll tell you, and I can build or fix it as an add-on. Starter Site is $1,500 total and Growth Site is $3,000 total, each with a 50% deposit to start.</p>
-</details>
-<details class="reveal faq-item" style="border-bottom:1px solid #CFC9BC">
-<summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>How long does a website take?</span><span class="faq-ic" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#B23A0B">+</span></summary>
-<p class="fade" style="margin:0 0 26px;font-size:17px;line-height:1.6;color:#3A3D40;max-width:640px">About 2 weeks once I have your photos, services and logins, with up to 3 rounds of revisions. The timeline comes in writing with the price. Website Care is $150 a month after launch and includes hosting and a reasonable amount of small edits. It takes 30 days notice to cancel.</p>
 </details>
 <details class="reveal faq-item" style="border-bottom:1px solid #CFC9BC">
 <summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>I already have a website or ads. Can you help?</span><span class="faq-ic" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#B23A0B">+</span></summary>
@@ -1107,10 +1002,10 @@ show(1);
 <p class="label" style="margin:0 0 -8px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;letter-spacing:0.12em;color:#F08A4B">[ READY WHEN YOU ARE ]</p>
 <h2 class="reveal final-h" style="margin:0;font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(48px,8vw,112px);line-height:0.92;letter-spacing:-0.04em">Pay per lead.<br>Not per <span class="hl-d">month.</span></h2>
 <div style="display:flex;gap:14px;flex-wrap:wrap">
-<a class="btn" href="https://cal.com/inflexion-strategy-call/15min" style="text-decoration:none;background:#C2410C;color:#fff;padding:18px 28px;border-radius:999px;font-weight:600;font-size:17px">Pick a time for your call →</a>
-<a class="btn btn-outline-light" href="#audit" style="text-decoration:none;border:2px solid #F4F1EA;color:#F4F1EA;padding:16px 26px;border-radius:999px;font-weight:600;font-size:17px">Get my free audit</a>
+<a class="btn" href="#audit" style="text-decoration:none;background:#C2410C;color:#fff;padding:18px 28px;border-radius:999px;font-weight:600;font-size:17px">Get my free audit →</a>
+<a class="btn btn-outline-light" href="https://cal.com/inflexion-strategy-call/15min" style="text-decoration:none;border:2px solid #F4F1EA;color:#F4F1EA;padding:16px 26px;border-radius:999px;font-weight:600;font-size:17px">Book a 15-min call</a>
 <a class="btn" href="mailto:jakob@inflexiongrowth.com" style="text-decoration:none;border:2px solid #F4F1EA;color:#F4F1EA;padding:16px 26px;border-radius:999px;font-weight:600;font-size:17px">jakob@inflexiongrowth.com</a>
-<span class="hand-final" style="display:inline-flex;align-items:center;gap:6px;transform:rotate(-3deg);margin-left:6px"><span class="hand" style="font-size:30px;color:#F08A4B;white-space:nowrap"><span class="arr-d">←</span><span class="arr-m">↑</span> 15 min, zero pressure</span></span>
+<span class="hand-final" style="display:inline-flex;align-items:center;gap:6px;transform:rotate(-3deg);margin-left:6px"><span class="hand" style="font-size:30px;color:#F08A4B;white-space:nowrap"><span class="arr-d">←</span><span class="arr-m">↑</span> free, no call needed</span></span>
 </div>
 <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;border-top:1px solid #3A3D40;padding-top:28px;margin-top:40px;font-size:14px;color:#A9AEB3">
 <span style="display:flex;align-items:center;gap:4px;padding-bottom:8px" aria-label="Inflexion Growth"><span class="logo-tile" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:none;border-radius:11px;background:#C2410C;border:3px solid #fff;box-sizing:border-box;transform:rotate(-6deg);box-shadow:0 4px 10px rgba(0,0,0,.22)"><svg aria-hidden="true" viewBox="60 195 1135 890" style="height:16px;width:auto;display:block"><path fill="#fff" d="M1184 205 L870 205 C740 205 680 270 635 370 L465 815 C420 910 360 978 275 978 L110 978 L70 1073 L380 1073 C500 1073 570 990 612 895 L795 440 C830 350 900 300 975 300 L1148 300 Z"></path></svg></span><span class="logo-word" style="position:relative;display:inline-block;font-family:Archivo,sans-serif;font-weight:900;font-size:22px;letter-spacing:-0.03em;color:#F4F1EA;line-height:1">inflexion<span class="logo-growth" aria-hidden="true" style="position:absolute;right:-8px;bottom:-17px;font-family:Caveat,cursive;font-weight:700;font-size:22px;letter-spacing:0;color:#F08A4B;transform:rotate(-6deg);white-space:nowrap">growth</span></span></span>
@@ -1120,8 +1015,8 @@ show(1);
 </section>
 
 <div class="mbar" style="display:none;position:sticky;bottom:0;z-index:20;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(244,241,234,0.94);backdrop-filter:blur(10px);border-top:1px solid #CFC9BC">
-<a class="btn" href="https://cal.com/inflexion-strategy-call/15min" style="flex:1.4;text-align:center;text-decoration:none;background:#16181A;color:#F4F1EA;padding:14px 12px;border-radius:999px;font-weight:600;font-size:15px">Book a free call</a>
-<a class="btn" href="#audit" style="flex:1;text-align:center;text-decoration:none;border:2px solid #16181A;color:#16181A;padding:12px 10px;border-radius:999px;font-weight:600;font-size:15px">Get my free audit</a>
+<a class="btn" href="#audit" style="flex:1.4;text-align:center;text-decoration:none;background:#16181A;color:#F4F1EA;padding:14px 12px;border-radius:999px;font-weight:600;font-size:15px">Get my free audit</a>
+<a class="btn" href="https://cal.com/inflexion-strategy-call/15min" style="flex:1;text-align:center;text-decoration:none;border:2px solid #16181A;color:#16181A;padding:12px 10px;border-radius:999px;font-weight:600;font-size:15px">Book a call</a>
 </div>
 <script>
 /* Hide the sticky bar while the quiz or the How it works graphic is on screen so it never covers them. */
