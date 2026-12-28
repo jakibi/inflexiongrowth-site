@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Casita Clips by Inflexion Growth</title>
-<meta name="claude:search" content="Landing page for Casita Clips by Inflexion Growth, a service that turns casita and guest house builders' project photos into short vertical videos. The first video is free and later ones are $149 each or $249 for three, with checkout links. Builders watch a finished sample video in a phone, with a sound button and a mock social feed around it, compare six video styles, see how the sample is built, read the price and FAQ, then open a form to upload photos and request the free video, or book a call. Sand, black and burnt orange with handwritten notes. Also a sales page or service website.">
 <meta name="description" content="I turn photos of your finished casitas into a short video for Instagram, Facebook and TikTok. Your first video is free.">
 <link rel="canonical" href="https://inflexiongrowth.com/casitas/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://inflexiongrowth.com/casitas/">
@@ -30,6 +29,27 @@ p{margin:0;color:var(--soft);text-wrap:pretty}a{color:inherit}
 .btns{display:flex;flex-wrap:wrap;gap:12px}:focus-visible{outline:3px solid var(--olight);outline-offset:3px}
 .grid{background:radial-gradient(closest-side at 60% 50%,rgba(240,138,75,.32),transparent),linear-gradient(#2E3236 3px,transparent 3px) -2px -2px/96px 96px,linear-gradient(90deg,#2E3236 3px,transparent 3px) -2px -2px/96px 96px,#1E2124;border-radius:28px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+/* Subtle motion (all disabled under prefers-reduced-motion via the rule above) */
+.note{cursor:pointer}
+.phone{cursor:pointer}
+.mail a[href^="mailto:"],.two a[href^="mailto:"],.two a[href*="tally.so"]{text-decoration:underline;text-underline-offset:3px}
+@media (prefers-reduced-motion:no-preference){
+.phone{transform:none;rotate:2deg;transition:rotate .45s cubic-bezier(.22,1,.36,1);animation:phoneFloat 6s ease-in-out infinite}
+.phone:hover{rotate:0deg}
+@keyframes phoneFloat{0%,100%{translate:0 0}50%{translate:0 -4px}}
+#snd.pulse{animation:sndPulse 2.2s ease-out infinite}
+@keyframes sndPulse{0%{box-shadow:0 0 0 0 rgba(240,138,75,.6)}70%{box-shadow:0 0 0 11px rgba(240,138,75,0)}100%{box-shadow:0 0 0 0 rgba(240,138,75,0)}}
+.rv{opacity:0;translate:0 16px;transition:opacity .45s cubic-bezier(.22,1,.36,1),translate .45s cubic-bezier(.22,1,.36,1);transition-delay:var(--d,0ms)}
+.rv.is-visible{opacity:1;translate:0 0}
+}
+.cv img{transition:transform .4s ease}
+@media (hover:hover){.st li:hover .cv img{transform:scale(1.04)}}
+.pts>div{border-top:2px solid transparent;padding:12px 10px 10px;margin:-12px -10px -10px;border-radius:12px;transition:border-color .3s,background-color .3s,box-shadow .3s}
+.pts>div.on{border-top-color:var(--orange);background:color-mix(in srgb,var(--orange) 7%,transparent)}
+.tl>div{transition:box-shadow .3s,opacity .3s}
+.tl>div.on{box-shadow:0 0 0 3px var(--olight),0 0 22px rgba(240,138,75,.45)}
 </style>
 </head>
 <body>
@@ -75,11 +95,11 @@ h1{font-size:clamp(38px,6vw,68px);letter-spacing:-.035em}.lead{font-size:clamp(1
 <p class="lab">[ FOR CASITA BUILDERS ]</p>
 <h1>Your finished casitas, turned into <span class="hl">video.</span></h1>
 <p class="lead">Send me photos of a project you've built. I'll turn them into a short vertical video you can post on Instagram, Facebook and TikTok. Your first one is free, and nobody has to come film.</p>
-<div class="btns"><a class="b dark" href="https://tally.so/r/7XolM6" target="_blank" rel="noopener">Get my free video →</a><a class="b out" href="https://cal.com/inflexion-strategy-call/15min" target="_blank" rel="noopener">Book a 15-min call</a></div>
+<div class="btns"><a class="b dark" href="https://tally.so/r/7XolM6" target="_blank" rel="noopener">Get my free video →</a><a class="b out" href="#price">See pricing</a></div>
 <p class="fine">One free video per company. No card needed.</p>
 </div>
 <figure class="stage grid" style="margin:0">
-<span class="note">turn the sound on ↓</span>
+<span class="note" role="button" tabindex="0" aria-label="Turn the sound on or off">turn the sound on ↓</span>
 <div class="phone"><video id="vid" src="casita-sample-v2.mp4" poster="poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Sample video: an empty backyard turns into a finished casita, then quick shots of the kitchen, bedroom, bathroom and patio, ending with a company name and phone number"></video>
 <div class="ui" aria-hidden="true">
 <div class="top"><span><em>Following</em>For you</span><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></div>
@@ -131,7 +151,7 @@ h1{font-size:clamp(38px,6vw,68px);letter-spacing:-.035em}.lead{font-size:clamp(1
 <ol>
 <li><h3>Fill out the form and upload your photos</h3><p>Send 8 to 15 photos of one project. Phone photos are fine if they're bright and sharp. Tell me which style you like, and add a "before" shot of the yard if you have one.</p></li>
 <li><h3>I check them and email you</h3><p>Usually within one business day. If the photos won't make a good video, I'll tell you what to send instead.</p></li>
-<li><h3>You get your free video</h3><p>Usually in about 3 business days. One round of changes is included.</p></li>
+<li><h3>You get your free video</h3><p>Usually within 24 hours. One round of changes is included.</p></li>
 <li><h3>Post it, and see if you want more</h3><p>It's yours to post, text to a homeowner, or put on your website. You don't have to buy anything after.</p></li>
 </ol>
 </div></section>
@@ -149,10 +169,10 @@ h1{font-size:clamp(38px,6vw,68px);letter-spacing:-.035em}.lead{font-size:clamp(1
 <p class="lab">[ PRICE ]</p>
 <h2>Your first video is <span class="hl">free.</span></h2>
 <div class="pr">
-<div class="grid"><h3>First video</h3><div class="big">$0</div><ul><li>One project, about 20 seconds</li><li>Captions, music and your contact details</li><li>One round of changes</li><li>Back in about 3 business days</li></ul><a class="b fr" href="https://tally.so/r/7XolM6" target="_blank" rel="noopener">Get my free video →</a></div>
+<div class="grid"><h3>First video</h3><div class="big">$0</div><ul><li>One project, about 20 seconds</li><li>Captions, music and your contact details</li><li>One round of changes</li><li>Back within 24 hours</li></ul><a class="b fr" href="https://tally.so/r/7XolM6" target="_blank" rel="noopener">Get my free video →</a></div>
 <div class="two"><h3>After that</h3><div class="more"><b>$149</b><span>one video</span><a class="b ln" href="https://whop.com/checkout/plan_AXh8YEOYJ2ctK" target="_blank" rel="noopener">Buy one video →</a></div>
 <div class="more"><i>Launch sale</i><b>$249</b><s>$399</s><span>three videos, $83 each</span><a class="b or" href="https://whop.com/checkout/plan_irwg6xcN6vq6h" target="_blank" rel="noopener">Buy three for $249 →</a></div>
-<p>Same video, faster. Photos and payment in by 2 PM Phoenix time, back the same day. After you check out, email your photos to jakob@inflexiongrowth.com.</p></div>
+<p>Same video, faster. Photos and payment in by 2 PM Phoenix time, back the same day. Same-day for 1 video (by 2 PM Phoenix time); within 24 hours for the 3-pack. After you check out, send your photos through the <a href="https://tally.so/r/7XolM6" target="_blank" rel="noopener">upload form</a> or email them to <a href="mailto:jakob@inflexiongrowth.com">jakob@inflexiongrowth.com</a>.</p></div>
 </div>
 <p class="ads"><b>Want homeowners to see it?</b> I also run Facebook and Instagram ads for local businesses. If you like your video, ask me about putting it in front of Phoenix-area homeowners.</p>
 </div></section>
@@ -190,7 +210,7 @@ footer{border-top:2px solid var(--line);padding-block:30px;font-size:15px}footer
 <div class="mail"><h3>Have these ready</h3><ul><li>8 to 15 photos of one casita</li><li>Your name, business, email and phone</li><li>Your website or Instagram, if you have one</li></ul>
 <a class="b go" href="https://tally.so/r/7XolM6" target="_blank" rel="noopener">Request my free video →</a>
 <a class="b out" href="https://cal.com/inflexion-strategy-call/15min" target="_blank" rel="noopener">Book a 15-min call first</a>
-<p class="q">Want it the same day, or already had your free one? <a href="#price">Buy one for $149 or three for $249</a>. Questions? <strong>jakob@inflexiongrowth.com</strong></p></div>
+<p class="q">Want it the same day, or already had your free one? <a href="#price">Buy one for $149 or three for $249</a>. Questions? <strong><a href="mailto:jakob@inflexiongrowth.com">jakob@inflexiongrowth.com</a></strong></p></div>
 </div></div></section>
 </main>
 
@@ -206,7 +226,33 @@ $('snd').onclick=()=>{v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play().cat
 for(const e of ['play','pause','volumechange'])v.addEventListener(e,lab);
 lab();
 v.addEventListener('timeupdate',()=>{$('prog').style.width=(v.currentTime/(v.duration||21)*100)+'%'});
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const note=document.querySelector('.note'),phone=document.querySelector('.phone'),sndB=$('snd');
+const toggle=()=>{v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play().catch(()=>{})}sync()};
+const sync=()=>{sndB.classList.toggle('pulse',v.muted&&!rm);if(note)note.textContent=v.muted?'turn the sound on ↓':'tap to mute sound ↑'};
+sndB.onclick=toggle;
+if(note){note.addEventListener('click',toggle);note.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}})}
+if(phone)phone.addEventListener('click',toggle);
+v.addEventListener('volumechange',sync);sync();
+const pts=[...document.querySelectorAll('.pts > div')],tl=[...document.querySelectorAll('.tl > div')];
+let cur=-1;
+const beat=()=>{const t=v.currentTime,i=t<2?0:t<5?1:t<15?2:3;if(i===cur)return;cur=i;pts.forEach((e,k)=>e.classList.toggle('on',k===i));tl.forEach((e,k)=>e.classList.toggle('on',k===i))};
+v.addEventListener('timeupdate',beat);v.addEventListener('loadedmetadata',beat);beat();
+if(!rm&&'IntersectionObserver' in window){
+const sel='.vid .in > .lab,.vid .in > h2,.vid .in > .sub,.vid .in > .fine,.tlh,.tl,.how .in > div,.how li,.price .in > .lab,.price .in > h2,.pr > div,.ads,.faq .in > div,.start .box > div,footer .in';
+const els=[...document.querySelectorAll(sel)];
+document.querySelectorAll('.st li').forEach((e,i)=>{e.style.setProperty('--d',(i%3)*60+'ms');els.push(e)});
+document.querySelectorAll('.pts > div').forEach((e,i)=>{e.style.setProperty('--d',i*60+'ms');els.push(e)});
+const vh=innerHeight;
+const todo=els.filter(e=>e.getBoundingClientRect().top>vh*0.92);
+todo.forEach(e=>e.classList.add('rv'));
+const io=new IntersectionObserver(en=>{for(const x of en){if(x.isIntersecting){x.target.classList.add('is-visible');io.unobserve(x.target)}}},{rootMargin:'0px 0px 0px 0px',threshold:0});
+todo.forEach(e=>io.observe(e));
+setTimeout(()=>todo.forEach(e=>{if(e.getBoundingClientRect().top<innerHeight)e.classList.add('is-visible')}),2500);
+addEventListener('beforeprint',()=>todo.forEach(e=>e.classList.add('is-visible')));
 }
+}
+
 </script>
 </body>
 </html>
