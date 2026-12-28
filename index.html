@@ -36,6 +36,8 @@ whop.track("page");
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script>(function(d){if(!("IntersectionObserver" in window)||!window.matchMedia||matchMedia("(prefers-reduced-motion: reduce)").matches)return;d.classList.add("js");setTimeout(function(){if(!window.__sOK)d.classList.remove("js");},4000);})(document.documentElement);</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -204,12 +206,12 @@ a{color:#16181A}a:hover{color:#B23A0B}
 .glow-dark{position:relative;overflow:hidden;background-image:radial-gradient(closest-side,rgba(194,65,12,0.42),transparent),radial-gradient(closest-side,rgba(240,138,75,0.14),transparent);background-size:640px 560px,520px 460px;background-position:right 4% center,left 2% top 8%;background-repeat:no-repeat;animation:drift 18s ease-in-out infinite alternate}
 @keyframes drift{from{background-position:right 4% center,left 2% top 8%}to{background-position:right 10% center,left 6% top 14%}}
 @keyframes up{from{opacity:0;translate:0 24px}to{opacity:1;translate:0 0}}@keyframes pop{from{opacity:0;scale:.85}to{opacity:1;scale:1}}@keyframes float{0%,100%{translate:0 0}50%{translate:0 -8px}}@keyframes bob{0%,100%{translate:0 0}50%{translate:0 5px}}@keyframes ping{0%{box-shadow:0 14px 30px rgba(0,0,0,.35),0 0 0 0 rgba(240,138,75,.55)}70%,100%{box-shadow:0 14px 30px rgba(0,0,0,.35),0 0 0 18px rgba(240,138,75,0)}}@keyframes fade{from{opacity:0}to{opacity:1}}
-.rise{animation:up .8s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.08s}.d2{animation-delay:.2s}.d3{animation-delay:.32s}.d4{animation-delay:.44s}
-.pop1,.pop2,.pop3{animation:pop .6s cubic-bezier(.2,.9,.3,1.3) both,float 6s ease-in-out infinite}.pop1{animation-delay:.5s,1.2s}.pop2{animation-delay:.9s,2.2s}.pop3{animation-delay:1.3s,3s}
-.ping{animation:ping 2.4s ease-out 2s infinite}.g1,.g2,.g3{animation:pop .6s cubic-bezier(.2,.9,.3,1.3) both,float 7s ease-in-out infinite}.g1{animation-delay:.6s,1.4s}.g2{animation-delay:.35s,2.4s}.g3{animation-delay:.95s,3.2s}.flow{animation:dash 1.6s linear infinite}@keyframes dash{to{stroke-dashoffset:-22}}.hl,.hl-d{font-family:Caveat,cursive;font-weight:700;font-size:1.28em;line-height:.8;letter-spacing:0;display:inline-block;transform:rotate(-2deg);padding:0 .06em}.hl{color:#C2410C}.hl-d{color:#F08A4B}.arr-m{display:none}.hand{font-family:Caveat,cursive;font-weight:700;line-height:1;letter-spacing:.01em}.grid-orange{background-image:linear-gradient(rgba(255,255,255,.09) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.09) 2px,transparent 2px);background-size:64px 64px}.playpulse{animation:ping3 2.2s ease-out infinite}@keyframes ping3{0%{box-shadow:0 0 0 0 rgba(240,138,75,.6)}70%,100%{box-shadow:0 0 0 16px rgba(240,138,75,0)}}.svc-tile{transition:transform .3s ease}.row:hover .svc-tile{transform:rotate(-2deg) scale(1.04)}.ping2{animation:ping2 2.4s ease-out 2s infinite}@keyframes ping2{0%{box-shadow:0 0 0 0 rgba(194,65,12,.45)}70%,100%{box-shadow:0 0 0 2.4cqw rgba(194,65,12,0)}}.bob{animation:bob 1.8s ease-in-out infinite}.fade{animation:fade .35s ease both}
-.btn{transition:transform .2s ease,background-color .2s ease,color .2s ease,box-shadow .2s ease}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(22,24,26,.18)}.btn:active{transform:translateY(0)}
+.rise{animation:up .8s var(--ease) both}.d1{animation-delay:.08s}.d2{animation-delay:.2s}.d3{animation-delay:.32s}.d4{animation-delay:.44s}
+.pop1,.pop2,.pop3{animation:pop .6s var(--ease-pop) both,float 6s ease-in-out infinite}.pop1{animation-delay:.5s,1.2s}.pop2{animation-delay:.9s,2.2s}.pop3{animation-delay:1.3s,3s}
+.ping{animation:ping 2.4s ease-out 2s infinite}.g1,.g2,.g3{animation:pop .6s var(--ease-pop) both,float 7s ease-in-out infinite}.g1{animation-delay:.6s,1.4s}.g2{animation-delay:.35s,2.4s}.g3{animation-delay:.95s,3.2s}.flow{animation:dash 1.6s linear infinite}@keyframes dash{to{stroke-dashoffset:-22}}.hl,.hl-d{font-family:Caveat,cursive;font-weight:700;font-size:1.28em;line-height:.8;letter-spacing:0;display:inline-block;transform:rotate(-2deg);padding:0 .06em}.hl{color:#C2410C}.hl-d{color:#F08A4B}.arr-m{display:none}.hand{font-family:Caveat,cursive;font-weight:700;line-height:1;letter-spacing:.01em}.grid-orange{background-image:linear-gradient(rgba(255,255,255,.09) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.09) 2px,transparent 2px);background-size:64px 64px}.playpulse{animation:ping3 2.2s ease-out infinite}@keyframes ping3{0%{box-shadow:0 0 0 0 rgba(240,138,75,.6)}70%,100%{box-shadow:0 0 0 16px rgba(240,138,75,0)}}.svc-tile{transition:transform .3s ease}.row:hover .svc-tile{transform:rotate(-2deg) scale(1.04)}.ping2{animation:ping2 2.4s ease-out 2s infinite}@keyframes ping2{0%{box-shadow:0 0 0 0 rgba(194,65,12,.45)}70%,100%{box-shadow:0 0 0 2.4cqw rgba(194,65,12,0)}}.bob{animation:bob 1.8s ease-in-out infinite}.fade{animation:fade .35s ease both}
+.btn{transition:transform var(--hover) var(--ease),background-color var(--hover) var(--ease),color var(--hover) var(--ease),box-shadow var(--hover) var(--ease)}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(22,24,26,.18)}.btn:active{transform:translateY(0)}
 .nav-links a{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .25s ease;padding-bottom:3px}.nav-links a:hover{background-size:100% 2px}
-.sticker{transition:transform .4s cubic-bezier(.2,.7,.2,1)}.sticker:hover{transform:rotate(-1.5deg) scale(1.03)}
+.sticker{transition:transform .4s var(--ease)}.sticker:hover{transform:rotate(-1.5deg) scale(1.03)}
 @supports (animation-timeline:view()){.reveal{animation:up linear both;animation-timeline:view();animation-range:entry 5% cover 30%}}
 @media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
 .btn-dark:hover{background:#B23A0B !important;color:#fff !important}
@@ -224,7 +226,7 @@ a{color:#16181A}a:hover{color:#B23A0B}
 .final-in{padding:48px 18px 24px !important;gap:20px !important}.final-h{font-size:36px !important}.final-in .btn{flex:1 1 100%;text-align:center;font-size:15px !important;padding:14px 16px !important}.final-in>div:last-child{margin-top:28px !important;font-size:12px !important}.mbar{display:flex !important}.mbar a{font-size:14px !important}.stats-note{font-size:14px !important}.stats-grid{grid-template-columns:1fr !important;gap:10px !important}.stat{padding:16px 16px !important;min-height:0 !important;border-radius:18px !important}.stat-l{font-size:16px !important;letter-spacing:0 !important;text-transform:none !important}p.label{font-size:11px !important;letter-spacing:.08em !important;line-height:1.4 !important}}
 @media (min-width:821px) and (max-width:1080px){.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
 @media (max-width:360px){.hero-h{font-size:31px !important}.sec-h,.about-sec h2{font-size:25px !important}}
-summary::-webkit-details-marker{display:none}details[open] .faq-ic{transform:rotate(45deg)}.faq-ic{transition:transform .2s ease;display:inline-block}html{scroll-behavior:smooth}
+summary::-webkit-details-marker{display:none}html{scroll-behavior:smooth}
 .fa-card{max-width:640px;margin:0 auto;box-sizing:border-box;background:#fff;border:1px solid #CFC9BC;border-radius:22px;padding:26px 20px;box-shadow:0 16px 40px rgba(22,24,26,.08)}
 .fa-card [hidden]{display:none !important}
 .fa-card .fa-title{margin:0 0 14px;font-family:Archivo,sans-serif;font-weight:900;font-size:28px;line-height:1.05;letter-spacing:-0.03em}.fa-lead{margin:0 0 22px;font-size:15px;line-height:1.55;color:#3A3D40}
@@ -232,14 +234,14 @@ summary::-webkit-details-marker{display:none}details[open] .faq-ic{transform:rot
 .fa-top{margin:0 0 22px}.fa-top-row{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
 .fa-count{margin:0 0 0 auto;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#B23A0B}
 .fa-back{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 10px 0 0;border:0;background:none;color:#16181A;font:600 15px Inter,system-ui,sans-serif;cursor:pointer}.fa-back:hover{color:#B23A0B}.fa-back svg{width:18px;height:18px;transition:transform .2s ease}.fa-back:hover svg{transform:translateX(-3px)}.fa-back:disabled{opacity:.5;cursor:default}
-.fa-bar{height:8px;border-radius:999px;background:#E6DFD1;overflow:hidden}.fa-fill{display:block;height:100%;width:100%;border-radius:999px;background:linear-gradient(90deg,#C2410C,#F08A4B);transform-origin:0 50%;transform:scaleX(.1667);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.fa-bar{height:8px;border-radius:999px;background:#E6DFD1;overflow:hidden}.fa-fill{display:block;height:100%;width:100%;border-radius:999px;background:linear-gradient(90deg,#C2410C,#F08A4B);transform-origin:0 50%;transform:scaleX(.1667);transition:transform .5s var(--ease)}
 .fa-step{min-width:0;margin:0 0 30px}
 .fa-js .fa-stage{min-height:380px;overflow:hidden;margin:0 -8px;padding:0 8px}.fa-js .fa-step{margin:0;padding:2px 0 8px}
 .fa-q{margin:0 0 18px;font-family:Archivo,sans-serif;font-weight:800;font-size:22px;line-height:1.15;letter-spacing:-0.02em}.fa-q:focus{outline:none}.fa-note{font:500 14px Inter,system-ui,sans-serif;letter-spacing:0;color:#5A5E62}
 .fa-opts{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.fa-grid2,.fa-grid4{grid-template-columns:repeat(2,minmax(0,1fr))}
 .fa-opt{position:relative;display:block;min-width:0}
 .fa-opt input{position:absolute;inset:0;z-index:1;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;scroll-margin-bottom:110px}
-.fa-face{position:relative;display:flex;align-items:center;gap:14px;box-sizing:border-box;height:100%;min-height:68px;padding:12px 46px 12px 14px;border:1.5px solid #CFC9BC;border-radius:18px;background:#F4F1EA;font-weight:600;font-size:16px;line-height:1.3;transition:transform .2s cubic-bezier(.2,.7,.2,1),border-color .2s ease,background-color .2s ease,box-shadow .2s ease}
+.fa-face{position:relative;display:flex;align-items:center;gap:14px;box-sizing:border-box;height:100%;min-height:68px;padding:12px 46px 12px 14px;border:1.5px solid #CFC9BC;border-radius:18px;background:#F4F1EA;font-weight:600;font-size:16px;line-height:1.3;transition:transform .2s var(--ease),border-color .2s ease,background-color .2s ease,box-shadow .2s ease}
 .fa-grid2 .fa-face,.fa-grid4 .fa-face{flex-direction:column;justify-content:center;gap:10px;min-height:108px;padding:18px 8px 14px;text-align:center;font-size:15px}
 .fa-ico{display:flex;flex:none;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;background:#fff;color:#C2410C}.fa-ico svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .fa-tick{position:absolute;top:50%;right:14px;width:22px;height:22px;margin-top:-11px;border-radius:50%;background:#C2410C;opacity:0;transform:scale(.4);transition:opacity .2s ease,transform .3s cubic-bezier(.2,.9,.3,1.6)}.fa-tick::after{content:"";position:absolute;left:8px;top:4px;width:4px;height:9px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
@@ -266,7 +268,7 @@ summary::-webkit-details-marker{display:none}details[open] .faq-ic{transform:rot
 .fa-bit{position:absolute;left:50%;top:50%;width:8px;height:12px;margin:-6px 0 0 -4px;border-radius:2px;opacity:0;pointer-events:none;animation:fa-burst 1.1s .7s cubic-bezier(.15,.7,.35,1) both}
 @keyframes fa-draw-ring{from{stroke-dashoffset:277}to{stroke-dashoffset:0}}@keyframes fa-draw-check{from{stroke-dashoffset:70;opacity:0}1%{opacity:1}to{stroke-dashoffset:0;opacity:1}}
 @keyframes fa-burst{0%{opacity:1;transform:translate(0,0) rotate(0deg) scale(.4)}60%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(1)}}
-.fa-in{animation:fa-in .36s cubic-bezier(.2,.7,.2,1) both}.fa-in-back{animation:fa-in-back .36s cubic-bezier(.2,.7,.2,1) both}.fa-out{animation:fa-out .17s ease-in both}.fa-out-back{animation:fa-out-back .17s ease-in both}
+.fa-in{animation:fa-in .36s var(--ease) both}.fa-in-back{animation:fa-in-back .36s var(--ease) both}.fa-out{animation:fa-out .17s ease-in both}.fa-out-back{animation:fa-out-back .17s ease-in both}
 @keyframes fa-in{from{opacity:0;transform:translateX(36px)}to{opacity:1;transform:none}}@keyframes fa-in-back{from{opacity:0;transform:translateX(-36px)}to{opacity:1;transform:none}}@keyframes fa-out{to{opacity:0;transform:translateX(-28px)}}@keyframes fa-out-back{to{opacity:0;transform:translateX(28px)}}
 @media (min-width:561px){.fa-grid4{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (min-width:821px){.fa-card{padding:48px;border-radius:32px}.fa-card .fa-title{font-size:40px}.fa-lead{margin-bottom:28px;font-size:17px}.fa-q{font-size:26px}}
@@ -332,20 +334,15 @@ summary::-webkit-details-marker{display:none}details[open] .faq-ic{transform:rot
    and the visitor has not asked for reduced motion; a timeout removes it again if the main script never starts. */
 html{scroll-padding-top:12px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@keyframes rv{from{opacity:0;translate:0 22px}to{opacity:1;translate:0 0}}
+@keyframes rv{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}
 @keyframes hl-draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-html.rv .reveal{animation:none;animation-timeline:auto;opacity:0;will-change:opacity,translate}
-html.rv .reveal.in{animation:rv .75s cubic-bezier(.2,.7,.2,1) var(--rd,0s) both;will-change:auto}
-@media (prefers-reduced-motion:reduce){html.rv .reveal{opacity:1;will-change:auto}}
+html.js .reveal{animation:none;animation-timeline:auto;opacity:0;will-change:opacity,translate}
+html.js .reveal.in{animation:rv var(--rv) var(--ease) var(--rd,0s) both;will-change:auto}
+@media (prefers-reduced-motion:reduce){html.js .reveal{opacity:1;will-change:auto}}
 /* Highlight words: a hand-drawn underline that draws itself in (hero on load, other headings when revealed). */
-.hl,.hl-d{position:relative}
-.hl::after,.hl-d::after{content:"";position:absolute;left:.06em;right:.06em;bottom:-.05em;height:.07em;border-radius:99px;background:currentColor;opacity:.4;transform-origin:0 50%;pointer-events:none}
-.hero-h .hl::after{animation:hl-draw .9s .9s cubic-bezier(.6,0,.2,1) both}
-html.rv .reveal .hl::after,html.rv .reveal .hl-d::after{transform:scaleX(0)}
-html.rv .reveal.in .hl::after,html.rv .reveal.in .hl-d::after{transform:scaleX(1);transition:transform .9s cubic-bezier(.6,0,.2,1) .45s}
 /* Hover: buttons lift (see .btn above); cards, rows and pills get a soft lift too. Hover devices only. */
-.stat{transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s ease}.pill{transition:transform .25s ease,background-color .25s ease,color .25s ease}
-.row-num,.row-title{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.stat{transition:transform .3s var(--ease),box-shadow .3s ease}.pill{transition:transform .25s ease,background-color .25s ease,color .25s ease}
+.row-num,.row-title{transition:transform .3s var(--ease)}
 .faq-q{transition:color .2s ease}
 .fa-submit,.fa-ghost{transition:transform .2s ease,background-color .2s ease,color .2s ease,box-shadow .2s ease,opacity .2s ease}
 @media (hover:hover){
@@ -357,29 +354,29 @@ html.rv .reveal.in .hl::after,html.rv .reveal.in .hl-d::after{transform:scaleX(1
 }
 /* Flow illustration: the three pieces wait until the graphic scrolls into view, then arrive ad -> site -> booked,
    and the calendar rows land one by one. Animations are applied only when .go is added so delays start on view, not on page load. */
-html.rv .grid-card[role="img"] *{animation-play-state:paused}
-html.rv .grid-card[role="img"].go *{animation-play-state:running}
-html.rv .grid-card[role="img"] .g1,
-html.rv .grid-card[role="img"] .g2,
-html.rv .grid-card[role="img"] .g3,
-html.rv .grid-card[role="img"] .ping2{animation:none}
-html.rv .grid-card[role="img"].go .g1,
-html.rv .grid-card[role="img"].go .g2,
-html.rv .grid-card[role="img"].go .g3{animation:pop .6s cubic-bezier(.2,.9,.3,1.3) both,float 7s ease-in-out infinite}
-html.rv .grid-card[role="img"].go .g2{animation-delay:.15s,1.2s}
-html.rv .grid-card[role="img"].go .g1{animation-delay:.4s,1.6s}
-html.rv .grid-card[role="img"].go .g3{animation-delay:.7s,2s}
+html.js .grid-card[role="img"] *{animation-play-state:paused}
+html.js .grid-card[role="img"].go *{animation-play-state:running}
+html.js .grid-card[role="img"] .g1,
+html.js .grid-card[role="img"] .g2,
+html.js .grid-card[role="img"] .g3,
+html.js .grid-card[role="img"] .ping2{animation:none}
+html.js .grid-card[role="img"].go .g1,
+html.js .grid-card[role="img"].go .g2,
+html.js .grid-card[role="img"].go .g3{animation:pop .6s var(--ease-pop) both,float 7s ease-in-out infinite}
+html.js .grid-card[role="img"].go .g2{animation-delay:.15s,1.2s}
+html.js .grid-card[role="img"].go .g1{animation-delay:.4s,1.6s}
+html.js .grid-card[role="img"].go .g3{animation-delay:.7s,2s}
 @keyframes rowin{from{opacity:0;translate:-12px 0}to{opacity:1;translate:0 0}}
-html.rv .grid-card[role="img"].go .g3>div:nth-child(2)>div:nth-child(n+2){animation:rowin .5s cubic-bezier(.2,.7,.2,1) both}
-html.rv .grid-card[role="img"].go .g3>div:nth-child(2)>div:nth-child(2){animation-delay:.85s}
-html.rv .grid-card[role="img"].go .g3>div:nth-child(2)>div:nth-child(3){animation-delay:1s}
-html.rv .grid-card[role="img"].go .g3>div:nth-child(2)>div:nth-child(4){animation:rowin .5s 1.15s cubic-bezier(.2,.7,.2,1) both,ping2 2.4s ease-out 2.2s infinite}
-html.rv .grid-card[role="img"].go .g3>div:nth-child(2)>div:nth-child(5){animation-delay:1.3s}
+html.js .grid-card[role="img"].go .g3>div:nth-child(2)>div:nth-child(n+2){animation:rowin .5s var(--ease) both}
+html.js .grid-card[role="img"].go .g3>div:nth-child(2)>div:nth-child(2){animation-delay:.85s}
+html.js .grid-card[role="img"].go .g3>div:nth-child(2)>div:nth-child(3){animation-delay:1s}
+html.js .grid-card[role="img"].go .g3>div:nth-child(2)>div:nth-child(4){animation:rowin .5s 1.15s var(--ease) both,ping2 2.4s ease-out 2.2s infinite}
+html.js .grid-card[role="img"].go .g3>div:nth-child(2)>div:nth-child(5){animation-delay:1.3s}
 
 
 /* How it works scene: 3D render layers that float. Fully visible without JS or with reduced motion. */
 .scene{position:relative;overflow:hidden;border-radius:28px;aspect-ratio:1300/1365;background:#D9C4A6}
-.scene img{display:block;width:100%;height:auto}.sc-l{position:absolute;transform:translate(calc(var(--mx,0)*var(--k,0)*1px),calc(var(--my,0)*var(--k,0)*1px));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.scene img{display:block;width:100%;height:auto}.sc-l{position:absolute;transform:translate(calc(var(--mx,0)*var(--k,0)*1px),calc(var(--my,0)*var(--k,0)*1px));transition:transform .5s var(--ease)}
 .sc-f{position:relative}.sc-ad{--k:-7}.sc-form{--k:-7}.sc-p2{--k:10}.sc-p1{--k:16}
 .sc-svg{position:absolute;inset:0;width:100%;height:100%}.sc-svg path{fill:none;stroke:#FFF6E9;stroke-width:12;stroke-linecap:round;stroke-linejoin:round}.sc-svg text{fill:#FFF6E9;font:700 60px Caveat,cursive;text-anchor:middle}
 .sc-ring{position:absolute;box-sizing:border-box;border:3px solid #fff;border-radius:999px;opacity:0;pointer-events:none}
@@ -387,15 +384,15 @@ html.rv .grid-card[role="img"].go .g3>div:nth-child(2)>div:nth-child(5){animatio
 @keyframes sc-fl{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -3.2%;rotate:var(--r,.8deg)}}@keyframes sc-fp{0%,100%{translate:0 0}50%{translate:0 -6%}}
 @keyframes sc-buzz{0%,88%,100%{rotate:0deg}90%{rotate:-1.6deg}92%{rotate:1.6deg}94%{rotate:-1.2deg}96%{rotate:1deg}98%{rotate:-.5deg}}
 @keyframes sc-ring{0%,86%{opacity:0;scale:1}88%{opacity:.95;scale:1}100%{opacity:0;scale:1.5 1.9}}@keyframes sc-draw{0%{stroke-dashoffset:1;stroke-opacity:0}1%{stroke-opacity:1}100%{stroke-dashoffset:0;stroke-opacity:1}}
-html.rv .scene:not(.go) .sc-f,html.rv .scene:not(.go) .sc-svg{opacity:0}
-html.rv .scene.go .sc-ad .sc-f{animation:sc-in .6s .1s cubic-bezier(.2,.8,.2,1) both,sc-fl 6.5s .7s ease-in-out infinite}
-html.rv .scene.go .sc-form .sc-f{--r:-.9deg;animation:sc-in .6s 1.1s cubic-bezier(.2,.8,.2,1) both,sc-fl 7.5s 1.7s ease-in-out infinite}
-html.rv .scene.go .sc-p1 .sc-f{animation:sc-land .6s 2.2s cubic-bezier(.2,.8,.2,1) both,sc-fp 4.8s 2.8s ease-in-out infinite,sc-buzz 6s 2.8s linear infinite}
-html.rv .scene.go .sc-p2 .sc-f{animation:sc-land .6s 2.6s cubic-bezier(.2,.8,.2,1) both,sc-fp 5.6s 3.2s ease-in-out infinite}
-html.rv .scene.go .sc-ring{animation:sc-ring 6s 2.8s ease-out infinite}
-html.rv .scene.go .sc-svg path{stroke-dasharray:1.02;animation:sc-draw .5s cubic-bezier(.5,0,.2,1) both}html.rv .scene.go .sc-a1 .ln{animation-delay:.6s}html.rv .scene.go .sc-a1 .hd{animation-duration:.2s;animation-delay:1.05s}html.rv .scene.go .sc-a2 .ln{animation-delay:1.6s}html.rv .scene.go .sc-a2 .hd{animation-duration:.2s;animation-delay:2.05s}
-html.rv .scene.go .sc-svg text{animation:fade .4s both}html.rv .scene.go .sc-svg .sc-t1{animation-delay:.9s}html.rv .scene.go .sc-svg .sc-t2{animation-delay:1.9s}
-html.rv .scene.off *{animation-play-state:paused!important}
+html.js .scene:not(.go) .sc-f,html.js .scene:not(.go) .sc-svg{opacity:0}
+html.js .scene.go .sc-ad .sc-f{animation:sc-in .6s .1s var(--ease) both,sc-fl 6.5s .7s ease-in-out infinite}
+html.js .scene.go .sc-form .sc-f{--r:-.9deg;animation:sc-in .6s 1.1s var(--ease) both,sc-fl 7.5s 1.7s ease-in-out infinite}
+html.js .scene.go .sc-p1 .sc-f{animation:sc-land .6s 2.2s var(--ease) both,sc-fp 4.8s 2.8s ease-in-out infinite,sc-buzz 6s 2.8s linear infinite}
+html.js .scene.go .sc-p2 .sc-f{animation:sc-land .6s 2.6s var(--ease) both,sc-fp 5.6s 3.2s ease-in-out infinite}
+html.js .scene.go .sc-ring{animation:sc-ring 6s 2.8s ease-out infinite}
+html.js .scene.go .sc-svg path{stroke-dasharray:1.02;animation:sc-draw .5s cubic-bezier(.5,0,.2,1) both}html.js .scene.go .sc-a1 .ln{animation-delay:.6s}html.js .scene.go .sc-a1 .hd{animation-duration:.2s;animation-delay:1.05s}html.js .scene.go .sc-a2 .ln{animation-delay:1.6s}html.js .scene.go .sc-a2 .hd{animation-duration:.2s;animation-delay:2.05s}
+html.js .scene.go .sc-svg text{animation:fade .4s both}html.js .scene.go .sc-svg .sc-t1{animation-delay:.9s}html.js .scene.go .sc-svg .sc-t2{animation-delay:1.9s}
+html.js .scene.off *{animation-play-state:paused!important}
 
 /* ===== Pay-per-lead redesign: pricing, example math ===== */
 .price-sec,.ex-sec{max-width:1280px;margin:0 auto;padding:36px 48px 72px}.ex-sec{padding-top:72px}
@@ -428,37 +425,24 @@ html.rv .scene.off *{animation-play-state:paused!important}
 }
 @media (max-width:960px){.hero-sec{grid-template-areas:"head" "body" "quiz"}}
 </style>
-<script>
-/* Runs before first paint of the page body: opt in to scroll reveals only when they can actually work. */
-(function(){var d=document.documentElement;
-if(!window.IntersectionObserver||!window.matchMedia||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-d.className+=" rv";
-setTimeout(function(){if(!window.__rvOK)d.className=d.className.replace(/\brv\b/,"");},4000);
-})();
-</script>
 
 <div class="glow-page" style="font-family:Inter,system-ui,sans-serif;color:#16181A;background-color:#F4F1EA;width:100%;min-height:100vh">
 
 <!-- NAV -->
-<header class="pad" style="max-width:1280px;margin:0 auto;padding:28px 48px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap">
-<a href="#top" aria-label="Inflexion home" style="text-decoration:none;display:flex;align-items:center;gap:5px;min-height:44px;padding-bottom:6px"><span class="logo-tile" style="display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex:none;border-radius:11px;background:#C2410C;border:3px solid #fff;box-sizing:border-box;transform:rotate(-6deg);box-shadow:0 4px 10px rgba(0,0,0,.22)"><svg aria-hidden="true" viewBox="60 195 1135 890" style="height:19px;width:auto;display:block"><path fill="#fff" d="M1184 205 L870 205 C740 205 680 270 635 370 L465 815 C420 910 360 978 275 978 L110 978 L70 1073 L380 1073 C500 1073 570 990 612 895 L795 440 C830 350 900 300 975 300 L1148 300 Z"></path></svg></span><span class="logo-word" style="position:relative;display:inline-block;font-family:Archivo,sans-serif;font-weight:900;font-size:26px;letter-spacing:-0.03em;color:#16181A;line-height:1">inflexion<span class="logo-growth" aria-hidden="true" style="position:absolute;right:-8px;bottom:-17px;font-family:Caveat,cursive;font-weight:700;font-size:25px;letter-spacing:0;color:#C2410C;transform:rotate(-6deg);white-space:nowrap">growth</span></span></a>
-<nav class="nav-links" aria-label="Main" style="display:flex;gap:26px;font-size:15px;font-weight:500">
-<a href="#how" style="text-decoration:none">How it works</a>
-<a href="#pricing" style="text-decoration:none">Pricing</a>
-<a href="/websites/" style="text-decoration:none">Websites</a>
-<a href="/content/" style="text-decoration:none">Content</a>
-<a href="#faq" style="text-decoration:none">FAQ</a>
-</nav>
-<a class="btn btn-dark nav-cta" href="https://cal.com/inflexion-strategy-call/15min" style="text-decoration:none;background:#16181A;color:#F4F1EA;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center">Book a 15-min call</a>
-</header>
+<header class="s-head"><div class="s-wrap s-head-in">
+<a class="s-logo" href="/" aria-label="Inflexion Growth home"><span class="s-tile"><svg aria-hidden="true" viewBox="60 195 1135 890"><path fill="#fff" d="M1184 205 L870 205 C740 205 680 270 635 370 L465 815 C420 910 360 978 275 978 L110 978 L70 1073 L380 1073 C500 1073 570 990 612 895 L795 440 C830 350 900 300 975 300 L1148 300 Z"/></svg></span><span class="s-word">inflexion<i aria-hidden="true">growth</i></span></a>
+<nav class="s-nav" aria-label="Main"><a href="/#how" aria-current="page">Pay-per-lead</a><a href="/websites/">Websites</a><a href="/content/">Content</a><a href="/#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+<div class="s-right"><a class="s-btn s-btn-dark s-head-cta" href="https://cal.com/inflexion-strategy-call/15min">Book a 15-min call</a><button class="s-menu" type="button" aria-expanded="false" aria-controls="s-sheet" aria-label="Open menu"><span></span><span></span></button></div>
+<div class="s-sheet" id="s-sheet" hidden><nav aria-label="Menu"><a href="/#how" aria-current="page">Pay-per-lead</a><a href="/websites/">Websites</a><a href="/content/">Content</a><a href="/#pricing">Pricing</a><a href="#faq">FAQ</a></nav><a class="s-btn s-btn-dark" href="https://cal.com/inflexion-strategy-call/15min">Book a 15-min call</a></div>
+</div></header>
 
 <!-- HERO (the audit quiz lives here; #audit is the jump target for every "free audit" link) -->
 <section id="top" class="pad hero-sec">
 <div class="hero-head">
-<p class="rise hero-kicker" style="margin:0;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;letter-spacing:0.12em;color:#B23A0B">[ PAY-PER-LEAD ADS FOR HOME-SERVICE PROS ]</p>
-<h1 class="hero-h rise d1">Pay per <span class="hl">lead</span>, not per month.</h1>
+<p class="hx hx-1 hero-kicker" style="margin:0;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;letter-spacing:0.12em;color:#B23A0B">[ PAY-PER-LEAD ADS FOR HOME-SERVICE PROS ]</p>
+<h1 class="hero-h hx hx-2">Pay per <span class="hl">lead</span>, not per month.</h1>
 </div>
-<div id="audit" class="hero-quiz rise d2">
+<div id="audit" class="hero-quiz hx hx-5">
 <div class="fa-card" id="fa-card">
 <div id="fa-body">
 <h2 class="sec-h fa-title">Get a free video audit of your ads, website and content</h2>
@@ -796,7 +780,7 @@ show(1);
 })();
 </script>
 </div>
-<div class="hero-body rise d3">
+<div class="hero-body hx hx-3">
 <p class="hero-lead" style="margin:0;font-size:19px;line-height:1.55;max-width:540px;color:#3A3D40">I'm Jakob. I run Facebook and Instagram ads for home-service contractors, and you only pay for the leads I send: $50 each, after a $300 setup. No monthly management fee.</p>
 <ul class="hero-points">
 <li>$300 setup, credited toward your first 6 leads</li>
@@ -920,7 +904,7 @@ show(1);
 <h2 class="sec-h reveal" style="margin:0;font-family:Archivo,sans-serif;font-weight:900;font-size:60px;line-height:1;letter-spacing:-0.03em">$300 to start. <span class="hl-d">$50 a lead</span> after that.</h2>
 <p class="reveal" style="margin:18px 0 0;font-size:18px;line-height:1.55;color:#C9CDD1;max-width:620px">No monthly management fee. If I don't send leads, there are no per-lead fees to pay.</p></div>
 <div class="pl-grid">
-<div class="grid-card price-card reveal">
+<div class="grid-card price-card reveal s-card s-lift">
 <div><p class="price-tag">SETUP, ONE-TIME</p><p class="price-big">$300</p><p class="price-sub">Credited toward your first 6 leads.</p></div>
 <div class="price-line"></div>
 <div><p class="price-tag">PER QUALIFIED LEAD</p><p class="price-big">$50</p><p class="price-sub">The same price in every trade.</p></div>
@@ -940,10 +924,10 @@ show(1);
 <h2 class="sec-h reveal" style="margin:0;font-family:Archivo,sans-serif;font-weight:900;font-size:60px;line-height:1;letter-spacing:-0.03em">Do the math on <span class="hl">one job.</span></h2>
 </div>
 <div class="ex-grid">
-<div class="ex-card reveal"><p class="ex-op">ASSUMED</p><p class="ex-num">~$40</p><p class="ex-cap">Meta ad cost per lead, paid to Meta</p></div>
-<div class="ex-card reveal"><p class="ex-op">+ MY FEE</p><p class="ex-num">$50</p><p class="ex-cap">per qualified lead</p></div>
-<div class="ex-card reveal"><p class="ex-op">= ABOUT</p><p class="ex-num">~$90</p><p class="ex-cap">all-in cost per lead</p></div>
-<div class="ex-card ex-hi reveal"><p class="ex-op">IF YOU CLOSE 1 IN 10</p><p class="ex-num">~$900</p><p class="ex-cap">to land one job</p></div>
+<div class="ex-card reveal s-card s-lift"><p class="ex-op">ASSUMED</p><p class="ex-num">~$40</p><p class="ex-cap">Meta ad cost per lead, paid to Meta</p></div>
+<div class="ex-card reveal s-card s-lift"><p class="ex-op">+ MY FEE</p><p class="ex-num">$50</p><p class="ex-cap">per qualified lead</p></div>
+<div class="ex-card reveal s-card s-lift"><p class="ex-op">= ABOUT</p><p class="ex-num">~$90</p><p class="ex-cap">all-in cost per lead</p></div>
+<div class="ex-card ex-hi reveal s-card s-lift"><p class="ex-op">IF YOU CLOSE 1 IN 10</p><p class="ex-num">~$900</p><p class="ex-cap">to land one job</p></div>
 </div>
 <p class="reveal" style="margin:22px 0 0;font-size:18px;line-height:1.55;color:#3A3D40;max-width:720px">Depending on your job size, the math can work. <a href="#audit" style="font-weight:600;text-decoration:underline;text-underline-offset:3px">Get a free video audit</a> to see if it makes sense for you.</p>
 <div class="ex-note reveal"><p style="margin:0"><b>This is an example, not a result or a promise.</b> The $40 cost per lead, the 1-in-10 close rate and the job size are assumptions to show the math. Your real numbers will differ, and your actual cost per lead shows up after the first 1 to 2 weeks of ads.</p></div>
@@ -959,8 +943,8 @@ show(1);
 <h2 class="sec-h reveal" style="margin:0;font-family:Archivo,sans-serif;font-weight:900;font-size:60px;line-height:1;letter-spacing:-0.03em;max-width:860px">Ads are the main thing. These help them <span class="hl">work.</span></h2>
 <p class="reveal" style="margin:18px 0 0;font-size:18px;line-height:1.55;color:#3A3D40;max-width:640px">You don't need either one to start. Add them if they make sense, and I'll tell you if they don't.</p>
 <div class="ow">
-<div class="ow-card reveal"><img src="assets/services/web.jpg" width="1130" height="850" loading="lazy" alt="Example website on a laptop and a phone"><div><h3>Websites</h3><p>If your site is losing the leads I send, I'll rebuild it. From $1,500, in about 2 weeks.</p><a class="btn btn-dark" href="/websites/">See websites →</a></div></div>
-<div class="ow-card reveal"><img src="assets/services/content.jpg" width="1010" height="760" loading="lazy" alt="Three example videos on phones: a roof, a pool and an AC unit"><div><h3>Content</h3><p>Send me photos of your jobs and I'll turn them into short videos you can post or run as ads.</p><a class="btn btn-dark" href="/content/">See content →</a></div></div>
+<div class="ow-card reveal s-card s-lift"><div class="s-zoom"><img src="assets/services/web.jpg" width="1130" height="850" loading="lazy" alt="Example website on a laptop and a phone"></div><div><h3>Websites</h3><p>If your site is losing the leads I send, I'll rebuild it. From $1,500, in about 2 weeks.</p><a class="btn btn-dark" href="/websites/">See websites →</a></div></div>
+<div class="ow-card reveal s-card s-lift"><div class="s-zoom"><img src="assets/services/content.jpg" width="1010" height="760" loading="lazy" alt="Three example videos on phones: a roof, a pool and an AC unit"></div><div><h3>Content</h3><p>Send me photos of your jobs and I'll turn them into short videos you can post or run as ads.</p><a class="btn btn-dark" href="/content/">See content →</a></div></div>
 </div>
 <p style="margin:18px 0 0;font-size:15px;color:#5A5E62">Examples, not real clients.</p>
 </section>
@@ -1001,50 +985,45 @@ show(1);
 </div>
 <div style="flex:999 1 560px;min-width:0;border-top:2px solid #16181A">
 <details class="reveal faq-item" style="border-bottom:1px solid #CFC9BC" open>
-<summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>Who pays for the ads?</span><span class="faq-ic" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#B23A0B">+</span></summary>
+<summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>Who pays for the ads?</span><span class="faq-ic" aria-hidden="true"></span></summary>
 <p class="fade" style="margin:0 0 26px;font-size:17px;line-height:1.6;color:#3A3D40;max-width:640px">You do, directly to Meta from your own ad account. I recommend about $1,000 a month to start. I never hold or carry your ad budget.</p>
 </details>
 <details class="reveal faq-item" style="border-bottom:1px solid #CFC9BC">
-<summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>Could I get a surprise bill?</span><span class="faq-ic" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#B23A0B">+</span></summary>
+<summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>Could I get a surprise bill?</span><span class="faq-ic" aria-hidden="true"></span></summary>
 <p class="fade" style="margin:0 0 26px;font-size:17px;line-height:1.6;color:#3A3D40;max-width:640px">No. Leads are capped at 30 a month to start. If you want more, tell me and I'll raise the cap. I bill weekly and attach the lead sheet, so you can see every lead you're paying for.</p>
 </details>
 <details class="reveal faq-item" style="border-bottom:1px solid #CFC9BC">
-<summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>What if you don't send any leads?</span><span class="faq-ic" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#B23A0B">+</span></summary>
+<summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>What if you don't send any leads?</span><span class="faq-ic" aria-hidden="true"></span></summary>
 <p class="fade" style="margin:0 0 26px;font-size:17px;line-height:1.6;color:#3A3D40;max-width:640px">Then there are no per-lead fees to pay. The $300 setup is the only thing you pay upfront, and it's credited toward your first 6 leads.</p>
 </details>
 <details class="reveal faq-item" style="border-bottom:1px solid #CFC9BC">
-<summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>Is there a contract? Can I cancel?</span><span class="faq-ic" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#B23A0B">+</span></summary>
+<summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>Is there a contract? Can I cancel?</span><span class="faq-ic" aria-hidden="true"></span></summary>
 <p class="fade" style="margin:0 0 26px;font-size:17px;line-height:1.6;color:#3A3D40;max-width:640px">There's no long-term contract. Either side can cancel with 7 days' written notice. Leads delivered before the end date are billed. The details are in the written service agreement, which you'll see before you pay anything.</p>
 </details>
 <details class="reveal faq-item" style="border-bottom:1px solid #CFC9BC">
-<summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>Who owns the accounts?</span><span class="faq-ic" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#B23A0B">+</span></summary>
+<summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>Who owns the accounts?</span><span class="faq-ic" aria-hidden="true"></span></summary>
 <p class="fade" style="margin:0 0 26px;font-size:17px;line-height:1.6;color:#3A3D40;max-width:640px">You do. The ad account, the Facebook Page and the pixel stay in your name. I work in them with partner access.</p>
 </details>
 <details class="reveal faq-item" style="border-bottom:1px solid #CFC9BC">
-<summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>I already have a website or ads. Can you help?</span><span class="faq-ic" aria-hidden="true" style="font-family:'JetBrains Mono',monospace;font-size:24px;color:#B23A0B">+</span></summary>
+<summary class="faq-q" style="list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:23px"><span>I already have a website or ads. Can you help?</span><span class="faq-ic" aria-hidden="true"></span></summary>
 <p class="fade" style="margin:0 0 26px;font-size:17px;line-height:1.6;color:#3A3D40;max-width:640px">Yes. Send it over for a <a href="#audit">free video audit</a>. I'll go over your ads, your website and some content ideas, even if you never hire me.</p>
 </details>
 </div>
 </section>
 
 <!-- FINAL CTA + FOOTER -->
-<section class="pad glow-dark" style="background-color:#16181A;color:#F4F1EA">
-<svg aria-hidden="true" viewBox="60 195 1135 890" style="position:absolute;right:-60px;top:40px;height:min(520px,70%);width:auto;opacity:.07;pointer-events:none"><path fill="#F08A4B" d="M1184 205 L870 205 C740 205 680 270 635 370 L465 815 C420 910 360 978 275 978 L110 978 L70 1073 L380 1073 C500 1073 570 990 612 895 L795 440 C830 350 900 300 975 300 L1148 300 Z"></path></svg>
-<div class="final-in" style="max-width:1280px;margin:0 auto;padding:72px 48px 48px;display:flex;flex-direction:column;gap:32px">
-<p class="label" style="margin:0 0 -8px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;letter-spacing:0.12em;color:#F08A4B">[ READY WHEN YOU ARE ]</p>
-<h2 class="reveal final-h" style="margin:0;font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(48px,8vw,112px);line-height:0.92;letter-spacing:-0.04em">Pay per lead.<br>Not per <span class="hl-d">month.</span></h2>
-<div style="display:flex;gap:14px;flex-wrap:wrap">
-<a class="btn" href="#audit" style="text-decoration:none;background:#C2410C;color:#fff;padding:18px 28px;border-radius:999px;font-weight:600;font-size:17px">Get my free audit →</a>
-<a class="btn btn-outline-light" href="https://cal.com/inflexion-strategy-call/15min" style="text-decoration:none;border:2px solid #F4F1EA;color:#F4F1EA;padding:16px 26px;border-radius:999px;font-weight:600;font-size:17px">Book a 15-min call</a>
-<a class="btn" href="mailto:jakob@inflexiongrowth.com" style="text-decoration:none;border:2px solid #F4F1EA;color:#F4F1EA;padding:16px 26px;border-radius:999px;font-weight:600;font-size:17px">jakob@inflexiongrowth.com</a>
-<span class="hand-final" style="display:inline-flex;align-items:center;gap:6px;transform:rotate(-3deg);margin-left:6px"><span class="hand" style="font-size:30px;color:#F08A4B;white-space:nowrap"><span class="arr-d">←</span><span class="arr-m">↑</span> free, no call needed</span></span>
-</div>
-<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;border-top:1px solid #3A3D40;padding-top:28px;margin-top:40px;font-size:14px;color:#A9AEB3">
-<span style="display:flex;align-items:center;gap:4px;padding-bottom:8px" aria-label="Inflexion Growth"><span class="logo-tile" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:none;border-radius:11px;background:#C2410C;border:3px solid #fff;box-sizing:border-box;transform:rotate(-6deg);box-shadow:0 4px 10px rgba(0,0,0,.22)"><svg aria-hidden="true" viewBox="60 195 1135 890" style="height:16px;width:auto;display:block"><path fill="#fff" d="M1184 205 L870 205 C740 205 680 270 635 370 L465 815 C420 910 360 978 275 978 L110 978 L70 1073 L380 1073 C500 1073 570 990 612 895 L795 440 C830 350 900 300 975 300 L1148 300 Z"></path></svg></span><span class="logo-word" style="position:relative;display:inline-block;font-family:Archivo,sans-serif;font-weight:900;font-size:22px;letter-spacing:-0.03em;color:#F4F1EA;line-height:1">inflexion<span class="logo-growth" aria-hidden="true" style="position:absolute;right:-8px;bottom:-17px;font-family:Caveat,cursive;font-weight:700;font-size:22px;letter-spacing:0;color:#F08A4B;transform:rotate(-6deg);white-space:nowrap">growth</span></span></span>
-<span>Pay-per-lead Meta ads · Phoenix, Arizona · © 2026</span>
-</div>
-</div>
-</section>
+<section class="s-close"><svg class="s-close-mk" aria-hidden="true" viewBox="60 195 1135 890"><path fill="#F08A4B" d="M1184 205 L870 205 C740 205 680 270 635 370 L465 815 C420 910 360 978 275 978 L110 978 L70 1073 L380 1073 C500 1073 570 990 612 895 L795 440 C830 350 900 300 975 300 L1148 300 Z"/></svg>
+<div class="s-wrap s-close-in">
+<p class="s-eyebrow" data-rv>[ READY WHEN YOU ARE ]</p>
+<h2 class="s-close-h" data-rv>Pay per lead.<br>Not per <span class="hl-d">month.</span></h2>
+<div class="s-btns" data-rv><a class="s-btn s-btn-lg s-btn-or" href="#audit">Get my free audit →</a><a class="s-btn s-btn-lg s-btn-line" href="https://cal.com/inflexion-strategy-call/15min">Book a 15-min call</a><a class="s-btn s-btn-lg s-btn-line" href="mailto:jakob@inflexiongrowth.com">jakob@inflexiongrowth.com</a><span class="hand-final" style="display:inline-flex;align-items:center;gap:6px;transform:rotate(-3deg);margin-left:6px"><span class="hand" style="font-size:30px;color:#F08A4B;white-space:nowrap"><span class="arr-d">←</span><span class="arr-m">↑</span> free, no call needed</span></span></div>
+</div></section>
+<footer class="s-foot"><div class="s-wrap s-foot-in">
+<a class="s-logo" href="/" aria-label="Inflexion Growth home"><span class="s-tile"><svg aria-hidden="true" viewBox="60 195 1135 890"><path fill="#fff" d="M1184 205 L870 205 C740 205 680 270 635 370 L465 815 C420 910 360 978 275 978 L110 978 L70 1073 L380 1073 C500 1073 570 990 612 895 L795 440 C830 350 900 300 975 300 L1148 300 Z"/></svg></span><span class="s-word">inflexion<i aria-hidden="true">growth</i></span></a>
+<nav aria-label="Footer"><a href="/#how">Pay-per-lead</a><a href="/websites/">Websites</a><a href="/content/">Content</a><a href="/casitas/">Casita videos</a></nav>
+<a href="mailto:jakob@inflexiongrowth.com">jakob@inflexiongrowth.com</a>
+<span>Phoenix, Arizona · © 2026</span>
+</div></footer>
 
 <div class="mbar" style="display:none;position:sticky;bottom:0;z-index:20;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(244,241,234,0.94);backdrop-filter:blur(10px);border-top:1px solid #CFC9BC">
 <a class="btn" href="#audit" style="flex:1.4;text-align:center;text-decoration:none;background:#16181A;color:#F4F1EA;padding:14px 12px;border-radius:999px;font-weight:600;font-size:15px">Get my free audit</a>
@@ -1066,23 +1045,6 @@ watch.observe(document.querySelector(".how-visual"));
 /* Motion polish. Everything here is optional: if it fails, the page is fully visible and the FAQ uses the native toggle. */
 (function(){
 var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
-window.__rvOK=true;
-
-/* revealOnScroll: adds .in to each .reveal as it enters view. Items entering together are staggered via --rd. */
-function revealOnScroll(){
-var items=document.querySelectorAll(".reveal");
-if(reduce||!window.IntersectionObserver){Array.prototype.forEach.call(items,function(el){el.classList.add("in");});return;}
-var io=new IntersectionObserver(function(entries){
-var hit=entries.filter(function(e){return e.isIntersecting;}).sort(function(a,b){
-var A=a.boundingClientRect,B=b.boundingClientRect;return A.top-B.top||A.left-B.left;});
-hit.forEach(function(e,i){
-e.target.style.setProperty("--rd",Math.min(i,5)*0.09+"s");
-e.target.classList.add("in");
-io.unobserve(e.target);
-});
-},{threshold:0.08,rootMargin:"0px 0px -6% 0px"});
-Array.prototype.forEach.call(items,function(el){io.observe(el);});
-}
 
 /* flowOnView: plays the How it works scene when it scrolls into view, pauses it off screen, and adds a slight mouse parallax. */
 function flowOnView(){
@@ -1101,39 +1063,12 @@ sc.addEventListener("pointerleave",function(){sc.style.setProperty("--mx",0);sc.
 }
 }
 
-/* faqSmooth: animates the height of <details> on open and close. Falls back to the native toggle. */
-function faqSmooth(){
-if(reduce||!document.documentElement.animate)return;
-Array.prototype.forEach.call(document.querySelectorAll(".faq-item"),function(el){
-var sum=el.querySelector("summary"),anim=null,isOpen=el.open;
-if(!sum)return;
-function finish(open){el.open=open;el.style.height="";el.style.overflow="";anim=null;}
-sum.addEventListener("click",function(ev){
-ev.preventDefault();
-var start=el.offsetHeight;
-if(anim){anim.onfinish=null;anim.cancel();anim=null;}
-/* isOpen tracks the target state, since el.open lags behind while a close is still animating. */
-var opening=!isOpen;isOpen=opening;
-el.style.height="";
-el.style.overflow="hidden";
-var chrome=el.offsetHeight-el.clientHeight;
-var end;
-if(opening){el.open=true;end=el.scrollHeight+chrome;}
-else{end=sum.offsetHeight+chrome;}
-anim=el.animate({height:[start+"px",end+"px"]},{duration:opening?380:300,easing:"cubic-bezier(.2,.7,.2,1)"});
-el.style.height=end+"px";
-anim.onfinish=function(){finish(opening);};
-});
-});
-}
-
-try{revealOnScroll();}catch(e){document.documentElement.className=document.documentElement.className.replace(/\brv\b/,"");}
 try{flowOnView();}catch(e){}
-try{faqSmooth();}catch(e){}
 })();
 </script>
 </div>
 
 
+<script src="/assets/site.js" defer></script>
 </body>
 </html>

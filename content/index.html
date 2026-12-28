@@ -21,6 +21,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Caveat:wght@700&family=Inter:wght@400;600&family=JetBrains+Mono:wght@700&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<script>(function(d){if(!("IntersectionObserver" in window)||!window.matchMedia||matchMedia("(prefers-reduced-motion: reduce)").matches)return;d.classList.add("js");setTimeout(function(){if(!window.__sOK)d.classList.remove("js");},4000);})(document.documentElement);</script>
 <style>
 :root{color-scheme:light;--sand:light-dark(#F4F1EA,#16181A);--ink:light-dark(#16181A,#F4F1EA);--soft:light-dark(#3A3D40,#C9CDD1);--line:light-dark(#CFC9BC,#3A3D40);--cream:light-dark(#EDE7DA,#2A2E32);--orange:#C2410C;--otext:light-dark(#B23A0B,#F08A4B);--olight:#F08A4B;--display:Archivo,system-ui,sans-serif;--hand:Caveat,cursive}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
@@ -28,21 +30,17 @@ html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--sand);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}h1,h2{font-weight:900;line-height:1;letter-spacing:-.03em}h2{font-size:clamp(32px,5vw,54px)}h3{font-weight:800;font-size:23px;line-height:1.15;letter-spacing:-.02em}
 p{margin:0;color:var(--soft);text-wrap:pretty}a{color:inherit}
-.in{max-width:1160px;margin:auto;padding-inline:max(5vw,20px)}section{padding-block:clamp(60px,8vw,104px)}
+.in{max-width:var(--wrap);margin:auto;padding-inline:var(--gutter)}section{padding-block:var(--sec)}
 .lab{font:700 13px/1.4 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.12em;color:var(--otext);margin-bottom:18px}
 .hl{font-family:var(--hand);font-weight:700;font-size:1.28em;line-height:.8;letter-spacing:0;display:inline-block;transform:rotate(-2deg);color:var(--otext);padding:0 .06em}
-.b{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:14px 26px;border-radius:999px;border:2px solid transparent;font:600 17px/1.2 Inter,system-ui,sans-serif;text-decoration:none;transition:transform .2s}
-.b:hover{transform:translateY(-2px)}.dark{background:var(--ink);color:var(--sand)}.out{border-color:var(--ink)}.wh{background:#fff;color:#16181A}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:14px 26px;border-radius:999px;border:2px solid transparent;font:600 17px/1.2 Inter,system-ui,sans-serif;text-decoration:none;position:relative;overflow:hidden;transition:transform var(--hover) var(--ease),box-shadow var(--hover) var(--ease),background-color var(--hover) var(--ease),color var(--hover) var(--ease)}
+@media(hover:hover){.b:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(22,24,26,.18)}}.dark{background:var(--ink);color:var(--sand)}.out{border-color:var(--ink)}.wh{background:#fff;color:#16181A}
 .btns{display:flex;flex-wrap:wrap;gap:12px}:focus-visible{outline:3px solid var(--olight);outline-offset:3px}
 .grid{background:radial-gradient(closest-side at 60% 50%,rgba(240,138,75,.32),transparent),linear-gradient(#2E3236 3px,transparent 3px) -2px -2px/96px 96px,linear-gradient(90deg,#2E3236 3px,transparent 3px) -2px -2px/96px 96px,#1E2124;border-radius:28px}
 .two{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px)}@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <style>
-header .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px}
-.logo{display:flex;align-items:center;gap:9px;text-decoration:none}.tile{width:42px;height:42px;flex:none;display:grid;place-items:center;background:var(--orange);border:3px solid #fff;border-radius:12px;transform:rotate(-6deg);box-shadow:0 3px 8px rgba(0,0,0,.2)}.tile svg{width:25px;height:20px}
-.logo b{display:block;font:900 23px/1 var(--display);letter-spacing:-.03em}.logo span span{display:block;font:700 19px/1 var(--hand);color:var(--otext)}
-header nav{display:flex;gap:22px;font-weight:600;font-size:16px}header nav a{text-decoration:none;padding:10px 0}header nav a:hover{text-decoration:underline;text-underline-offset:5px}@media(max-width:680px){header nav a:not(:last-child){display:none}}
 .hero{padding-block:clamp(20px,3vw,40px) clamp(60px,8vw,96px)}.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:center}
 h1{font-size:clamp(38px,5.6vw,66px);letter-spacing:-.035em}.lead{font-size:clamp(17px,1.8vw,20px);line-height:1.55;margin:24px 0 28px;max-width:34em}
 .shot{margin:0}.shot img{display:block;width:100%;height:auto;border-radius:28px}.shot figcaption{font-size:14px;color:var(--soft);margin-top:12px}
@@ -55,14 +53,12 @@ h1{font-size:clamp(38px,5.6vw,66px);letter-spacing:-.035em}.lead{font-size:clamp
 .care{margin-top:20px;border:2px solid #3A3D40;border-radius:28px;padding:clamp(24px,4vw,40px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 40px;align-items:center}.care b{font:900 clamp(38px,5vw,56px)/1 var(--display);letter-spacing:-.04em}.care small{font:600 17px Inter,sans-serif;letter-spacing:0}.care p{margin-top:6px}
 .fine{margin-top:26px}.or{background:var(--orange);color:#fff;margin-top:28px}@media(max-width:700px){.cards,.care{grid-template-columns:minmax(0,1fr)}}
 
-.steps{list-style:none;margin:0;padding:0}.steps li{padding:24px 0;border-top:2px solid var(--line)}.steps li:first-child{border-color:var(--ink)}.steps p{margin-top:6px}
+.steps{list-style:none;margin:0;padding:0}.steps p{margin-top:6px}
 
 .bun{background:var(--cream)}.sum{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:18px;align-items:center;margin:40px 0 24px}.sum div b{display:block;font:900 clamp(36px,5.500vw,64px)/1 var(--display);letter-spacing:-.04em}.sum i{font:900 34px var(--display);color:var(--otext)}.sum .to b{color:var(--otext)}@media(max-width:700px){.sum{grid-template-columns:minmax(0,1fr);gap:8px}.sum b{font-size:52px!important}}
 
-details{border-top:2px solid var(--line)}details:last-child{border-bottom:2px solid var(--line)}summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font:800 20px/1.25 var(--display)}summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:26px;line-height:1;color:var(--otext)}details[open] summary::after{content:"–"}details p{padding:0 32px 22px 0}
+details{border-top:2px solid var(--line)}details:last-child{border-bottom:2px solid var(--line)}summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font:800 20px/1.25 var(--display)}summary::-webkit-details-marker{display:none}details p{padding:0 32px 22px 0}
 
-.end{padding-top:0}.box{background:var(--orange);color:#fff;border-radius:28px;padding:clamp(28px,6vw,72px)}.box p,.box .hl{color:#fff}.box p{margin:20px 0 28px;font-size:19px;max-width:34em}.box .o{border-color:#fff}
-footer{border-top:2px solid var(--line);padding-block:30px;font-size:15px}footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 28px}
 </style>
 <script>
 !function(w,d,s,u,n,a,b){if(w[n])return;a=w[n]={q:[],t:+new Date,s:[],o:u,track:function(){a.q.push([+new Date].concat([].slice.call(arguments)))},setScope:function(){a.s=[].slice.call(arguments).filter(function(x){return typeof x==="string"});a.q.push([+new Date,"setScope"].concat(a.s))},scope:function(){var c=[].slice.call(arguments);return{track:function(){a.q.push([+new Date].concat([].slice.call(arguments)).concat([{__scope:c}]))}}}};b=d.createElement(s);b.async=1;b.src=u+"/s.js";d.getElementsByTagName(s)[0].parentNode.insertBefore(b,d.getElementsByTagName(s)[0])}(window,document,"script","https://t.whop.tw","whop");
@@ -70,42 +66,55 @@ whop.setScope("biz_fDvLQnLW8Fhz4u");
 whop.track("page");
 </script>
 </head>
-<body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mk" viewBox="60 195 1135 890"><path fill="#fff" d="M1184 205 L870 205 C740 205 680 270 635 370 L465 815 C420 910 360 978 275 978 L110 978 L70 1073 L380 1073 C500 1073 570 990 612 895 L795 440 C830 350 900 300 975 300 L1148 300 Z"/></symbol></svg>
-<header><div class="in">
-<a class="logo" href="/" aria-label="Inflexion Growth home"><span class="tile"><svg aria-hidden="true"><use href="#mk"/></svg></span><span><b>inflexion</b><span>growth</span></span></a>
-<nav aria-label="Page"><a href="/">Pay-per-lead ads</a><a href="/websites/">Websites</a><a href="#styles">Styles</a><a href="#cprice">Price</a><a href="https://cal.com/inflexion-strategy-call/15min">Book a call</a></nav>
+<body data-rv-auto="main section .lab, main section h2, main section .sub, main section .fine, main section .two > p, .cards > div, .care, .st li, .steps li, details.faq-item, .four li, a.or">
+<header class="s-head"><div class="s-wrap s-head-in">
+<a class="s-logo" href="/" aria-label="Inflexion Growth home"><span class="s-tile"><svg aria-hidden="true" viewBox="60 195 1135 890"><path fill="#fff" d="M1184 205 L870 205 C740 205 680 270 635 370 L465 815 C420 910 360 978 275 978 L110 978 L70 1073 L380 1073 C500 1073 570 990 612 895 L795 440 C830 350 900 300 975 300 L1148 300 Z"/></svg></span><span class="s-word">inflexion<i aria-hidden="true">growth</i></span></a>
+<nav class="s-nav" aria-label="Main"><a href="/#how">Pay-per-lead</a><a href="/websites/">Websites</a><a href="/content/" aria-current="page">Content</a><a href="/#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+<div class="s-right"><a class="s-btn s-btn-dark s-head-cta" href="https://cal.com/inflexion-strategy-call/15min">Book a 15-min call</a><button class="s-menu" type="button" aria-expanded="false" aria-controls="s-sheet" aria-label="Open menu"><span></span><span></span></button></div>
+<div class="s-sheet" id="s-sheet" hidden><nav aria-label="Menu"><a href="/#how">Pay-per-lead</a><a href="/websites/">Websites</a><a href="/content/" aria-current="page">Content</a><a href="/#pricing">Pricing</a><a href="#faq">FAQ</a></nav><a class="s-btn s-btn-dark" href="https://cal.com/inflexion-strategy-call/15min">Book a 15-min call</a></div>
 </div></header>
 <main>
 <div class="hero"><div class="in">
-<div><p class="lab">[ CONTENT FOR HOME-SERVICE PROS ]</p><h1>Your best work, worth <span class="hl">posting.</span></h1><p class="lead">You already have the photos on your phone. I turn them into short videos for Instagram, Facebook and TikTok. Nobody has to come film, and you don't have to be on camera.</p><div class="btns"><a class="b dark" href="https://tally.so/r/7XolM6">Get your first video free →</a><a class="b out" href="#styles">See the styles</a></div></div>
-<figure class="shot"><img src="/assets/services/content.jpg" width="1010" height="760" alt="Three example videos on phones: a new roof, a finished pool and an AC unit"><figcaption>Example videos made with 3D scenes. Yours will use your real jobs.</figcaption></figure>
+<div><p class="lab hx hx-1">[ CONTENT FOR HOME-SERVICE PROS ]</p><h1 class="hx hx-2">Your best work, worth <span class="hl">posting.</span></h1><p class="lead hx hx-3">You already have the photos on your phone. I turn them into short videos for Instagram, Facebook and TikTok. Nobody has to come film, and you don't have to be on camera.</p><div class="btns hx hx-4"><a class="b dark" href="https://tally.so/r/7XolM6">Get your first video free →</a><a class="b out" href="#styles">See the styles</a></div></div>
+<figure class="shot hx hx-5 s-tilt" data-tilt><div class="s-tilt-t s-float"><span class="s-phones"><img class="s-base" src="/assets/services/content.jpg" width="1010" height="760" alt="Three example videos on phones: a new roof, a finished pool and an AC unit"><img class="s-ph s-ph1" aria-hidden="true" src="/assets/services/content.jpg" width="1010" height="760" alt=""><img class="s-ph s-ph2" aria-hidden="true" src="/assets/services/content.jpg" width="1010" height="760" alt=""><img class="s-ph s-ph3" aria-hidden="true" src="/assets/services/content.jpg" width="1010" height="760" alt=""></span></div><figcaption>Example videos made with 3D scenes. Yours will use your real jobs.</figcaption></figure>
 </div></div>
 <style>
 .sty{background:var(--cream)}.st{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 22px}.st h3{margin:14px 0 6px}.st p{font-size:16px;line-height:1.5}.cv{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#1E2124}.cv img{width:100%;height:100%;object-fit:cover;object-position:50% 62%;display:block}.cv::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(0,0,0,.76))}.cv b{position:absolute;left:18px;right:18px;bottom:18px;z-index:1;color:#fff;font:900 clamp(18px,2.4vw,29px)/1.05 var(--display);letter-spacing:-.02em;text-wrap:balance}.sub{margin-top:18px;max-width:38em}
 @media(max-width:620px){.st{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}.st h3{font-size:19px}}
 </style>
-<section class="sty" id="styles"><div class="in"><p class="lab">[ WHAT I MAKE ]</p><h2>Six ways to show the <span class="hl">job.</span></h2><p class="sub">Works for roofing, pools, HVAC, remodeling, landscaping and most other trades. Pick one, or send what you have and I'll pick what fits.</p><ul class="st"><li><div class="cv"><img src="/assets/services/pool.jpg" alt="" loading="lazy"><b>This was just dirt</b></div><h3>Before and after</h3><p>Where the job started, then how it turned out.</p></li><li><div class="cv"><img src="/assets/services/build.jpg" alt="" loading="lazy"><b>Slab to finished</b></div><h3>Job progress</h3><p>Day one to done. Shows people how you work.</p></li><li><div class="cv"><img src="/assets/services/patio.jpg" alt="" loading="lazy"><b>Take a look around</b></div><h3>Walkthrough</h3><p>A quick tour of a finished project.</p></li><li><div class="cv"><img src="/assets/services/detail.jpg" alt="" loading="lazy"><b>It's in the details</b></div><h3>Close-ups</h3><p>Tile, trim, welds, wiring. For work that holds up close.</p></li><li><div class="cv"><img src="/assets/services/ac.jpg" alt="" loading="lazy"><b>Is your AC dying?</b></div><h3>Common questions</h3><p>Something customers always ask, answered on screen.</p></li><li><div class="cv"><img src="/assets/services/roof.jpg" alt="" loading="lazy"><b>Ready for storm season?</b></div><h3>Seasonal reminder</h3><p>A timely nudge before storms, summer or the holidays.</p></li></ul><p class="fine">Example covers made from 3D scenes, not client work.</p></div></section>
-<section><div class="in two"><div><p class="lab">[ HOW IT WORKS ]</p><h2>Send photos. Get a <span class="hl">video.</span></h2></div><ol class="steps">
+<section class="sty" id="styles"><div class="in"><p class="lab">[ WHAT I MAKE ]</p><h2>Six ways to show the <span class="hl">job.</span></h2><p class="sub">Works for roofing, pools, HVAC, remodeling, landscaping and most other trades. Pick one, or send what you have and I'll pick what fits.</p><ul class="st"><li><div class="cv s-card s-zoom s-lift"><img src="/assets/services/pool.jpg" alt="" loading="lazy"><b>This was just dirt</b></div><h3>Before and after</h3><p>Where the job started, then how it turned out.</p></li><li><div class="cv s-card s-zoom s-lift"><img src="/assets/services/build.jpg" alt="" loading="lazy"><b>Slab to finished</b></div><h3>Job progress</h3><p>Day one to done. Shows people how you work.</p></li><li><div class="cv s-card s-zoom s-lift"><img src="/assets/services/patio.jpg" alt="" loading="lazy"><b>Take a look around</b></div><h3>Walkthrough</h3><p>A quick tour of a finished project.</p></li><li><div class="cv s-card s-zoom s-lift"><img src="/assets/services/detail.jpg" alt="" loading="lazy"><b>It's in the details</b></div><h3>Close-ups</h3><p>Tile, trim, welds, wiring. For work that holds up close.</p></li><li><div class="cv s-card s-zoom s-lift"><img src="/assets/services/ac.jpg" alt="" loading="lazy"><b>Is your AC dying?</b></div><h3>Common questions</h3><p>Something customers always ask, answered on screen.</p></li><li><div class="cv s-card s-zoom s-lift"><img src="/assets/services/roof.jpg" alt="" loading="lazy"><b>Ready for storm season?</b></div><h3>Seasonal reminder</h3><p>A timely nudge before storms, summer or the holidays.</p></li></ul><p class="fine">Example covers made from 3D scenes, not client work.</p></div></section>
+<section><div class="in two"><div><p class="lab">[ HOW IT WORKS ]</p><h2>Send photos. Get a <span class="hl">video.</span></h2></div><ol class="steps s-steps">
 <li><h3>Send 8 to 15 photos of one job</h3><p>Phone photos are fine if they're bright and sharp.</p></li>
 <li><h3>I check them first</h3><p>If they won't make a good video, I'll tell you what to send instead.</p></li>
 <li><h3>I make it and send it over</h3><p>Usually within 24 hours, with captions, music and your contact details. One round of changes is included.</p></li>
 <li><h3>It's yours to use</h3><p>Post it, text it to a customer, put it on your website or run it as an ad.</p></li></ol></div></section>
 <section class="pk" id="cprice"><div class="in"><p class="lab">[ PRICE ]</p><h2>Your first video is <span class="hl">free.</span></h2>
-<div class="cards"><div class="pl"><h3>One video</h3><div class="big">$149</div><p>One job, about 20 seconds.</p><ul><li>Captions and music</li><li>Your name and number at the end</li><li>One round of changes</li></ul><a class="b ln" href="https://whop.com/checkout/ch_oOL3pTZf0gF4FJR/">Buy one video →</a></div>
-<div class="grid"><h3>Three videos</h3><div class="big">$249</div><p>$83 each. Launch price, normally $399.</p><ul><li>Three jobs, or three styles of one job</li><li>Everything in one video</li><li>Enough to post for a few weeks</li></ul><a class="b wh" href="https://whop.com/checkout/ch_9qASbKk7NMWBpGH/">Buy three for $249 →</a></div></div>
+<div class="cards"><div class="pl s-card s-lift"><h3>One video</h3><div class="big">$149</div><p>One job, about 20 seconds.</p><ul><li>Captions and music</li><li>Your name and number at the end</li><li>One round of changes</li></ul><a class="b ln" href="https://whop.com/checkout/ch_oOL3pTZf0gF4FJR/">Buy one video →</a></div>
+<div class="grid s-card s-lift"><h3>Three videos</h3><div class="big">$249</div><p>$83 each. Launch price, normally $399.</p><ul><li>Three jobs, or three styles of one job</li><li>Everything in one video</li><li>Enough to post for a few weeks</li></ul><a class="b wh" href="https://whop.com/checkout/ch_9qASbKk7NMWBpGH/">Buy three for $249 →</a></div></div>
 <a class="b or" href="https://tally.so/r/7XolM6">Request my free video →</a><p class="fine">One free video per company. When you buy, the photo upload form opens right after checkout. Want swipe posts for Instagram too? Ask on the call and I'll quote them in writing.</p></div></section>
 <section class="bun"><div class="in two"><div><p class="lab">[ CONTENT + ADS ]</p><h2>Put it in front of <span class="hl">homeowners.</span></h2></div><p style="font-size:19px">A video you post reaches the people who already follow you. An ad reaches homeowners near you who don't. If you like your video, I can run it as a Facebook or Instagram ad, and you pay $50 per qualified lead after a $300 setup. Ad spend is separate and goes straight to Meta. <a href="/">See how pay-per-lead works</a>.</p></div></section>
 <section><div class="in two"><div><p class="lab">[ QUESTIONS ]</p><h2>Straight <span class="hl">answers.</span></h2></div><div>
-<details open><summary>What's the catch with the free one?</summary><p>I'm building up examples of my work, and I'm hoping you'll like yours enough to order more. You don't have to buy anything.</p></details>
-<details><summary>Do you add things that aren't in my photos?</summary><p>No. I move, zoom and cut between your real photos. A homeowner should see the work you actually did.</p></details>
-<details><summary>What if I don't have a "before" photo?</summary><p>That's fine. Only the before and after needs one. The other styles work with photos of the finished job.</p></details>
-<details><summary>Will this get me leads?</summary><p>I can't promise that. It gives you something better to post than a still photo. How many people see it depends on where you post it and whether you run ads.</p></details>
-<details><summary>I build casitas. Do you have examples?</summary><p>Yes. There's <a href="/casitas/">a page made just for casita builders</a> with a full sample video.</p></details>
+<details class="faq-item" open><summary><span>What's the catch with the free one?</span><span class="faq-ic" aria-hidden="true"></span></summary><p>I'm building up examples of my work, and I'm hoping you'll like yours enough to order more. You don't have to buy anything.</p></details>
+<details class="faq-item"><summary><span>Do you add things that aren't in my photos?</span><span class="faq-ic" aria-hidden="true"></span></summary><p>No. I move, zoom and cut between your real photos. A homeowner should see the work you actually did.</p></details>
+<details class="faq-item"><summary><span>What if I don't have a "before" photo?</span><span class="faq-ic" aria-hidden="true"></span></summary><p>That's fine. Only the before and after needs one. The other styles work with photos of the finished job.</p></details>
+<details class="faq-item"><summary><span>Will this get me leads?</span><span class="faq-ic" aria-hidden="true"></span></summary><p>I can't promise that. It gives you something better to post than a still photo. How many people see it depends on where you post it and whether you run ads.</p></details>
+<details class="faq-item"><summary><span>I build casitas. Do you have examples?</span><span class="faq-ic" aria-hidden="true"></span></summary><p>Yes. There's <a href="/casitas/">a page made just for casita builders</a> with a full sample video.</p></details>
 </div></div></section>
-<section class="end"><div class="in"><div class="box"><h2>Send me your best <span class="hl">job.</span></h2><p>I'll turn it into a video, free. One per company. Not sure what to post? The free audit covers content ideas too.</p><div class="btns"><a class="b wh" href="https://tally.so/r/7XolM6">Get my free video →</a><a class="b o" href="/#audit">Get a free audit first</a></div></div></div></section>
 </main>
-<footer><div class="in"><span><b>Inflexion Growth</b> · Phoenix, Arizona · © 2026</span><a href="mailto:jakob@inflexiongrowth.com">jakob@inflexiongrowth.com</a></div></footer>
+<section class="s-close"><svg class="s-close-mk" aria-hidden="true" viewBox="60 195 1135 890"><path fill="#F08A4B" d="M1184 205 L870 205 C740 205 680 270 635 370 L465 815 C420 910 360 978 275 978 L110 978 L70 1073 L380 1073 C500 1073 570 990 612 895 L795 440 C830 350 900 300 975 300 L1148 300 Z"/></svg>
+<div class="s-wrap s-close-in">
+<p class="s-eyebrow" data-rv>[ READY WHEN YOU ARE ]</p>
+<h2 class="s-close-h" data-rv>Send me your best <span class="hl-d">job.</span></h2>
+<p class="s-close-p" data-rv>I'll turn it into a video, free. One per company. Not sure what to post? The free audit covers content ideas too.</p>
+<div class="s-btns" data-rv><a class="s-btn s-btn-lg s-btn-or" href="https://tally.so/r/7XolM6">Get my free video →</a><a class="s-btn s-btn-lg s-btn-line" href="/#audit">Get a free audit first</a></div>
+</div></section>
+<footer class="s-foot"><div class="s-wrap s-foot-in">
+<a class="s-logo" href="/" aria-label="Inflexion Growth home"><span class="s-tile"><svg aria-hidden="true" viewBox="60 195 1135 890"><path fill="#fff" d="M1184 205 L870 205 C740 205 680 270 635 370 L465 815 C420 910 360 978 275 978 L110 978 L70 1073 L380 1073 C500 1073 570 990 612 895 L795 440 C830 350 900 300 975 300 L1148 300 Z"/></svg></span><span class="s-word">inflexion<i aria-hidden="true">growth</i></span></a>
+<nav aria-label="Footer"><a href="/#how">Pay-per-lead</a><a href="/websites/">Websites</a><a href="/content/">Content</a><a href="/casitas/">Casita videos</a></nav>
+<a href="mailto:jakob@inflexiongrowth.com">jakob@inflexiongrowth.com</a>
+<span>Phoenix, Arizona · © 2026</span>
+</div></footer>
 
+<script src="/assets/site.js" defer></script>
 </body>
 </html>

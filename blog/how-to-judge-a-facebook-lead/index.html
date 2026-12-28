@@ -30,6 +30,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script>(function(d){if(!("IntersectionObserver" in window)||!window.matchMedia||matchMedia("(prefers-reduced-motion: reduce)").matches)return;d.classList.add("js");setTimeout(function(){if(!window.__sOK)d.classList.remove("js");},4000);})(document.documentElement);</script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -140,8 +142,6 @@ img,svg{max-width:100%}
 summary::-webkit-details-marker{display:none}
 .b-faq-q{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;min-height:44px;font-family:Archivo,sans-serif;font-weight:800;font-size:21px;line-height:1.25}
 .b-faq-q:hover{color:#B23A0B}
-.faq-ic{transition:transform .2s ease;display:inline-block;flex:none;font-family:'JetBrains Mono',monospace;font-size:24px;color:#B23A0B}
-details[open] .faq-ic{transform:rotate(45deg)}
 .b-faq-a{margin:0 0 22px;font-size:17px;line-height:1.6;color:#3A3D40}
 .b-cta-text a{color:#F4F1EA}
 .b-list{list-style:none;margin:24px 0 0;padding:0;border-top:2px solid #16181A}
@@ -154,22 +154,17 @@ details[open] .faq-ic{transform:rotate(45deg)}
 .b-wrap{padding:8px 18px 56px}.b-p,.b-ul,.b-ol{font-size:17px}.b-h2{margin-top:38px}.b-faq-q{font-size:18px;padding:18px 0}
 .final-in{padding:48px 18px 24px !important;gap:20px !important}.final-in .btn{flex:1 1 100%;text-align:center;font-size:15px !important;padding:14px 16px !important}.b-table th,.b-table td{padding:12px 14px;font-size:15px}}
 @media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+.b-final{padding-bottom:0}
 </style>
 </head>
 <body>
 <div class="glow-page" style="width:100%;min-height:100vh">
-<header class="pad b-header">
-<a href="../../" aria-label="Inflexion home" style="text-decoration:none;display:flex;align-items:center;gap:5px;min-height:44px;padding-bottom:6px"><span class="logo-tile" style="display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex:none;border-radius:11px;background:#C2410C;border:3px solid #fff;box-sizing:border-box;transform:rotate(-6deg);box-shadow:0 4px 10px rgba(0,0,0,.22)"><svg aria-hidden="true" viewBox="60 195 1135 890" style="height:19px;width:auto;display:block"><path fill="#fff" d="M1184 205 L870 205 C740 205 680 270 635 370 L465 815 C420 910 360 978 275 978 L110 978 L70 1073 L380 1073 C500 1073 570 990 612 895 L795 440 C830 350 900 300 975 300 L1148 300 Z"></path></svg></span><span class="logo-word" style="position:relative;display:inline-block;font-family:Archivo,sans-serif;font-weight:900;font-size:26px;letter-spacing:-0.03em;color:#16181A;line-height:1">inflexion<span class="logo-growth" aria-hidden="true" style="position:absolute;right:-8px;bottom:-17px;font-family:Caveat,cursive;font-weight:700;font-size:25px;letter-spacing:0;color:#C2410C;transform:rotate(-6deg);white-space:nowrap">growth</span></span></a>
-<nav class="nav-links" aria-label="Main" style="display:flex;gap:26px;font-size:15px;font-weight:500">
-<a href="../../#how" style="text-decoration:none">How it works</a>
-<a href="../../#pricing" style="text-decoration:none">Pricing</a>
-<a href="../../#leads" style="text-decoration:none">Qualified leads</a>
-<a href="../../#websites" style="text-decoration:none">Websites</a>
-<a href="../../#audit" style="text-decoration:none">Free audit</a>
-<a href="../../#faq" style="text-decoration:none">FAQ</a>
-</nav>
-<a class="btn btn-dark nav-cta" href="https://cal.com/inflexion-strategy-call/15min" style="text-decoration:none;background:#16181A;color:#F4F1EA;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center">Book a 15-min call</a>
-</header>
+<header class="s-head"><div class="s-wrap s-head-in">
+<a class="s-logo" href="/" aria-label="Inflexion Growth home"><span class="s-tile"><svg aria-hidden="true" viewBox="60 195 1135 890"><path fill="#fff" d="M1184 205 L870 205 C740 205 680 270 635 370 L465 815 C420 910 360 978 275 978 L110 978 L70 1073 L380 1073 C500 1073 570 990 612 895 L795 440 C830 350 900 300 975 300 L1148 300 Z"/></svg></span><span class="s-word">inflexion<i aria-hidden="true">growth</i></span></a>
+<nav class="s-nav" aria-label="Main"><a href="/#how">Pay-per-lead</a><a href="/websites/">Websites</a><a href="/content/">Content</a><a href="/#pricing">Pricing</a><a href="/#faq">FAQ</a></nav>
+<div class="s-right"><a class="s-btn s-btn-dark s-head-cta" href="https://cal.com/inflexion-strategy-call/15min">Book a 15-min call</a><button class="s-menu" type="button" aria-expanded="false" aria-controls="s-sheet" aria-label="Open menu"><span></span><span></span></button></div>
+<div class="s-sheet" id="s-sheet" hidden><nav aria-label="Menu"><a href="/#how">Pay-per-lead</a><a href="/websites/">Websites</a><a href="/content/">Content</a><a href="/#pricing">Pricing</a><a href="/#faq">FAQ</a></nav><a class="s-btn s-btn-dark" href="https://cal.com/inflexion-strategy-call/15min">Book a 15-min call</a></div>
+</div></header>
 <main class="b-wrap">
 <article>
 <p class="b-kicker">[ INFLEXION BLOG · FOR CONTRACTORS ]</p>
@@ -321,23 +316,23 @@ details[open] .faq-ic{transform:rotate(45deg)}
 <h2 class="b-h2" id="faq">FAQ: judging Facebook lead quality</h2>
 <div class="b-faq">
 <details class="faq-item">
-<summary class="faq-q b-faq-q"><span>What is a qualified lead?</span><span class="faq-ic" aria-hidden="true">+</span></summary>
+<summary class="faq-q b-faq-q"><span>What is a qualified lead?</span><span class="faq-ic" aria-hidden="true"></span></summary>
 <p class="b-faq-a">A real person with a working phone number, inside your service area, asking about a service you offer, and not a duplicate.</p>
 </details>
 <details class="faq-item">
-<summary class="faq-q b-faq-q"><span>Is a lead bad if they don&#x27;t answer the phone?</span><span class="faq-ic" aria-hidden="true">+</span></summary>
+<summary class="faq-q b-faq-q"><span>Is a lead bad if they don&#x27;t answer the phone?</span><span class="faq-ic" aria-hidden="true"></span></summary>
 <p class="b-faq-a">No. A real person who doesn't pick up is still a real lead. Text them and try again later that day and the next day.</p>
 </details>
 <details class="faq-item">
-<summary class="faq-q b-faq-q"><span>Is a lead bad if they&#x27;re just getting quotes?</span><span class="faq-ic" aria-hidden="true">+</span></summary>
+<summary class="faq-q b-faq-q"><span>Is a lead bad if they&#x27;re just getting quotes?</span><span class="faq-ic" aria-hidden="true"></span></summary>
 <p class="b-faq-a">No. Most homeowners compare a few companies. Shopping around is normal and doesn't make the lead unqualified.</p>
 </details>
 <details class="faq-item">
-<summary class="faq-q b-faq-q"><span>How long do I have to dispute a lead with Inflexion?</span><span class="faq-ic" aria-hidden="true">+</span></summary>
+<summary class="faq-q b-faq-q"><span>How long do I have to dispute a lead with Inflexion?</span><span class="faq-ic" aria-hidden="true"></span></summary>
 <p class="b-faq-a">48 hours from delivery, and only if the lead fails the qualified-lead definition. Leads not disputed in that window count as qualified.</p>
 </details>
 <details class="faq-item">
-<summary class="faq-q b-faq-q"><span>Does Inflexion guarantee that leads turn into jobs?</span><span class="faq-ic" aria-hidden="true">+</span></summary>
+<summary class="faq-q b-faq-q"><span>Does Inflexion guarantee that leads turn into jobs?</span><span class="faq-ic" aria-hidden="true"></span></summary>
 <p class="b-faq-a">No. I send leads that meet the qualified-lead definition. There's no guarantee of lead volume or booked jobs.</p>
 </details>
 </div>
@@ -349,18 +344,21 @@ details[open] .faq-ic{transform:rotate(45deg)}
 <svg aria-hidden="true" viewBox="60 195 1135 890" style="position:absolute;right:-60px;top:40px;height:min(520px,70%);width:auto;opacity:.07;pointer-events:none"><path fill="#F08A4B" d="M1184 205 L870 205 C740 205 680 270 635 370 L465 815 C420 910 360 978 275 978 L110 978 L70 1073 L380 1073 C500 1073 570 990 612 895 L795 440 C830 350 900 300 975 300 L1148 300 Z"></path></svg>
 <div class="final-in" style="max-width:1280px;margin:0 auto;padding:72px 48px 48px;display:flex;flex-direction:column;gap:28px">
 <p class="label" style="margin:0 0 -8px;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;letter-spacing:0.12em;color:#F08A4B">[ WANT TO SEE IF IT FITS? ]</p>
-<h2 class="final-h" style="margin:0;font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(44px,7vw,96px);line-height:0.92;letter-spacing:-0.04em">Pay per lead.<br>Not per <span class="hl-d">month.</span></h2>
+<h2 class="final-h" data-rv style="margin:0;font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(44px,7vw,96px);line-height:0.92;letter-spacing:-0.04em">Pay per lead.<br>Not per <span class="hl-d">month.</span></h2>
 <div class="b-cta-text"><p class="b-p" style="color:#D8D4CA;font-size:18px;max-width:680px">If you'd like a second set of eyes on your numbers, book a <a href="https://cal.com/inflexion-strategy-call/15min" class="b-a">free 15-minute call</a> or ask for a <a href="https://inflexiongrowth.com/#audit" class="b-a">free video audit</a>. If a retainer looks like the better fit for you, that's worth knowing too.</p></div>
 <div style="display:flex;gap:14px;flex-wrap:wrap">
 <a class="btn" href="https://cal.com/inflexion-strategy-call/15min" style="text-decoration:none;background:#C2410C;color:#fff;padding:18px 28px;border-radius:999px;font-weight:600;font-size:17px">Book a free 15-min call →</a>
 <a class="btn" href="../../#audit" style="text-decoration:none;border:2px solid #F4F1EA;color:#F4F1EA;padding:16px 26px;border-radius:999px;font-weight:600;font-size:17px">Get my free video audit</a>
 </div>
-<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;border-top:1px solid #3A3D40;padding-top:28px;margin-top:32px;font-size:14px;color:#A9AEB3">
-<span style="display:flex;align-items:center;gap:4px;padding-bottom:8px" aria-label="Inflexion Growth"><span class="logo-tile" style="display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:none;border-radius:11px;background:#C2410C;border:3px solid #fff;box-sizing:border-box;transform:rotate(-6deg);box-shadow:0 4px 10px rgba(0,0,0,.22)"><svg aria-hidden="true" viewBox="60 195 1135 890" style="height:16px;width:auto;display:block"><path fill="#fff" d="M1184 205 L870 205 C740 205 680 270 635 370 L465 815 C420 910 360 978 275 978 L110 978 L70 1073 L380 1073 C500 1073 570 990 612 895 L795 440 C830 350 900 300 975 300 L1148 300 Z"></path></svg></span><span class="logo-word" style="position:relative;display:inline-block;font-family:Archivo,sans-serif;font-weight:900;font-size:22px;letter-spacing:-0.03em;color:#F4F1EA;line-height:1">inflexion<span class="logo-growth" aria-hidden="true" style="position:absolute;right:-8px;bottom:-17px;font-family:Caveat,cursive;font-weight:700;font-size:22px;letter-spacing:0;color:#F08A4B;transform:rotate(-6deg);white-space:nowrap">growth</span></span></span>
-<span>Pay-per-lead Meta ads · Phoenix, Arizona · © 2026</span>
-</div>
 </div>
 </section>
+<footer class="s-foot"><div class="s-wrap s-foot-in">
+<a class="s-logo" href="/" aria-label="Inflexion Growth home"><span class="s-tile"><svg aria-hidden="true" viewBox="60 195 1135 890"><path fill="#fff" d="M1184 205 L870 205 C740 205 680 270 635 370 L465 815 C420 910 360 978 275 978 L110 978 L70 1073 L380 1073 C500 1073 570 990 612 895 L795 440 C830 350 900 300 975 300 L1148 300 Z"/></svg></span><span class="s-word">inflexion<i aria-hidden="true">growth</i></span></a>
+<nav aria-label="Footer"><a href="/#how">Pay-per-lead</a><a href="/websites/">Websites</a><a href="/content/">Content</a><a href="/casitas/">Casita videos</a></nav>
+<a href="mailto:jakob@inflexiongrowth.com">jakob@inflexiongrowth.com</a>
+<span>Phoenix, Arizona · © 2026</span>
+</div></footer>
 </div>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
