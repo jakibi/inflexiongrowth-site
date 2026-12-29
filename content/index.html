@@ -116,5 +116,25 @@ whop.track("page");
 </div></footer>
 
 <script src="/assets/site.js" defer></script>
+<script src="https://tally.so/widgets/embed.js" async></script>
+<script>
+  // Record a free-video request with Whop only after Tally accepts the submission.
+  function inflexionReportFreeVideoRequest(submission) {
+    if (!submission || !submission.id) return;
+    var key = "inflexion_lead_" + submission.id;
+    try { if (localStorage.getItem(key)) return; localStorage.setItem(key, "1"); } catch (e) {}
+    window.whop && window.whop.track("lead", { event_id: submission.id });
+  }
+
+  document.addEventListener("click", function (e) {
+    var link = e.target.closest('a[href^="https://tally.so/r/7XolM6"]');
+    if (!link || !window.Tally) return; // no popup script yet: the plain link still opens the form
+    e.preventDefault();
+    window.Tally.openPopup("7XolM6", {
+      layout: "modal",
+      onSubmit: inflexionReportFreeVideoRequest
+    });
+  });
+</script>
 </body>
 </html>
